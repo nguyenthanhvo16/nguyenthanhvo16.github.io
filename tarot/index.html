@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chuyện người Nguyên kể</title>
+<link rel="canonical" href="https://nguyenthanhvo16.github.io/tarot/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Chuyện người Nguyên kể", "url": "https://nguyenthanhvo16.github.io/tarot/", "inLanguage": "vi"}</script>
 <meta name="description" content="Góc nhỏ của Nguyên: những công cụ nhìn lại mình, chuyện tarot và vài dòng tản mạn.">
 <meta property="og:title" content="Chuyện người Nguyên kể">
 <meta property="og:image" content="https://nguyenthanhvo16.github.io/tarot/images/og.jpg">
@@ -86,6 +88,7 @@
   <footer class="footer">© Chuyện người Nguyên kể</footer>
 </div>
 <script src="/tarot/posts.js"></script>
+<script src="/tarot/static-posts.js"></script>
 <script src="/tarot/blog-api.js"></script>
 <script src="/tarot/astro.js"></script>
 <script src="/tarot/stats.js"></script>
@@ -96,7 +99,7 @@
   document.getElementById('yf').onsubmit=function(e){e.preventDefault();window.track('xem_nam_sinh',{nam:document.getElementById('yi').value});location.href='/tarot/goc-viet/?cat='+encodeURIComponent('Trải bài theo năm sinh')+'&nam='+document.getElementById('yi').value};
   var fmt=function(d){var p=d.split('-');return p[2]+'/'+p[1]+'/'+p[0]};
   function latest(){document.getElementById('latest').innerHTML=window.ALL_POSTS().slice(0,3).map(function(p){
-    return '<a class="post" href="/tarot/goc-viet/#'+p.id+'"><img class="pc" src="'+window.COVER(p)+'" alt=""><div class="meta">'+p.cat+' · '+fmt(p.date)+'</div><h3>'+p.title+'</h3><p>'+p.excerpt+'</p></a>';
+    return '<a class="post" href="'+((window.STATIC_POSTS||[]).indexOf(p.id)>=0?'/tarot/goc-viet/'+p.id+'/':'/tarot/goc-viet/#'+p.id)+'"><img class="pc" src="'+window.COVER(p)+'" alt=""><div class="meta">'+p.cat+' · '+fmt(p.date)+'</div><h3>'+p.title+'</h3><p>'+p.excerpt+'</p></a>';
   }).join('')}
   latest();window.onPostsUpdate=latest;
 </script>

@@ -4,6 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Thông điệp ngày · Chuyện người Nguyên kể</title>
+<link rel="canonical" href="https://nguyenthanhvo16.github.io/tarot/thong-diep/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Chuyện người Nguyên kể">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Thông điệp ngày · Chuyện người Nguyên kể">
+<meta property="og:description" content="Mỗi ngày một lá bài tarot và một lời nhắc từ bầu trời.">
+<meta property="og:url" content="https://nguyenthanhvo16.github.io/tarot/thong-diep/">
+<meta property="og:image" content="https://nguyenthanhvo16.github.io/tarot/images/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Mỗi ngày một lá bài tarot và một lời nhắc từ bầu trời.">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Mali:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/tarot/style.css">
@@ -87,7 +96,7 @@
       $('fl').classList.add('open');window.track('rut_bai',{la_bai:c[0],huong:p.rev?'nguoc':'xuoi'});
       setTimeout(function(){
         var s=p.rev?1:0;
-        $('msg').innerHTML='<span class="dir">'+c[0]+' · '+(s?'Ngược':'Xuôi')+'</span>'+body(s)+'<details class="other"><summary>Xem ý nghĩa '+(s?'xuôi':'ngược')+' của lá này</summary>'+body(1-s)+'</details><p class="tip">'+window.CARD_TIP+'</p>';
+        $('msg').innerHTML='<span class="dir">'+c[0]+' · '+(s?'Ngược':'Xuôi')+'</span>'+body(s)+'<details class="other"><summary>Xem ý nghĩa '+(s?'xuôi':'ngược')+' của lá này</summary>'+body(1-s)+'</details><p style="text-align:center;margin:18px 0 0"><a class="btn ghost" href="/tarot/la-bai/'+c[0].toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'/">Đọc đầy đủ ý nghĩa lá này</a></p><p class="tip">'+window.CARD_TIP+'</p>';
       },350);
     };
   }

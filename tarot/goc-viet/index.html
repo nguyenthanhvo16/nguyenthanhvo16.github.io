@@ -4,6 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Góc viết · Chuyện người Nguyên kể</title>
+<link rel="canonical" href="https://nguyenthanhvo16.github.io/tarot/goc-viet/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Chuyện người Nguyên kể">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Góc viết · Chuyện người Nguyên kể">
+<meta property="og:description" content="Tarot và những tản mạn của Nguyên.">
+<meta property="og:url" content="https://nguyenthanhvo16.github.io/tarot/goc-viet/">
+<meta property="og:image" content="https://nguyenthanhvo16.github.io/tarot/images/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Tarot và những tản mạn của Nguyên.">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Mali:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/tarot/style.css">
@@ -20,8 +29,10 @@
 </div>
 <script src="/tarot/posts.js"></script>
 <script src="/tarot/blog-api.js"></script>
+<script src="/tarot/static-posts.js"></script>
 <script>
 (function(){
+  var SP=window.STATIC_POSTS||[];function pl(id){return SP.indexOf(id)>=0?"/tarot/goc-viet/"+id+"/":"#"+id}
   var app=document.getElementById('app'), cat='Tất cả', nam='';
   var q=new URLSearchParams(location.search); if(q.get('cat'))cat=q.get('cat'); if(q.get('nam'))nam=q.get('nam');
   var drafts=[];
@@ -33,7 +44,7 @@
     var shown=posts.filter(function(p){return (cat==='Tất cả'||p.cat===cat)&&(!nam||p.nam===nam)});
     app.innerHTML='<section class="hero" style="padding-bottom:20px"><p class="eyebrow">Góc viết</p><h1 style="font-size:clamp(32px,7vw,52px)">Tarot và <span class="hl">những tản mạn</span></h1></section>'
       +(nam?'<p class="note">Đang xem: người sinh năm '+nam+' · <a href="/tarot/goc-viet/">bỏ lọc</a></p>':'')+(cat==='Tất cả'&&!nam?'<div class="tiles">'+[['Tarot','cat-tarot'],['Trải bài theo năm sinh','cat-namsinh'],['Trải bài chung','cat-chung'],['Tản mạn','cat-tanman']].map(function(t){return '<a class="tile" href="#" data-c="'+t[0]+'"><img src="/tarot/images/'+t[1]+'.webp" alt="" onerror="this.remove()"><b>'+t[0]+'</b></a>'}).join('')+'</div>':'')+'<div class="chips">'+cats.map(function(c){return '<button class="chip'+(c===cat?' on':'')+'" data-c="'+c+'">'+c+'</button>'}).join('')+'</div>'
-      +'<div class="post-list">'+(shown.map(function(p){return '<a class="post" href="#'+p.id+'"><img class="pc" src="'+window.COVER(p)+'" alt=""><div class="meta">'+p.cat+' · '+fmt(p.date)+'</div><h3>'+p.title+'</h3><p>'+p.excerpt+'</p></a>'}).join('')||'<p>Chưa có bài nào.</p>')+'</div>';
+      +'<div class="post-list">'+(shown.map(function(p){return '<a class="post" href="'+pl(p.id)+'"><img class="pc" src="'+window.COVER(p)+'" alt=""><div class="meta">'+p.cat+' · '+fmt(p.date)+'</div><h3>'+p.title+'</h3><p>'+p.excerpt+'</p></a>'}).join('')||'<p>Chưa có bài nào.</p>')+'</div>';
     app.querySelectorAll('.chip,.tile').forEach(function(b){b.onclick=function(e){e.preventDefault();cat=b.dataset.c;nam='';list()}});
   }
   function one(id){
@@ -43,7 +54,7 @@
     app.innerHTML='<a class="back" href="#">← Tất cả bài viết</a><article class="article"><div class="meta" style="color:var(--muted);font-size:14px">'+p.cat+' · '+fmt(p.date)+'</div><h1>'+p.title+'</h1><img class="cover" src="'+window.COVER(p)+'" alt=""><div class="body">'+p.body+'</div></article>';
     window.scrollTo(0,0);window.trackView&&window.trackView(p.title);window.track('doc_bai',{bai:p.title,chuyen_muc:p.cat});
   }
-  function route(){var id=location.hash.slice(1);id?one(id):list()}
+  function route(){var id=location.hash.slice(1);if(id&&SP.indexOf(id)>=0){location.replace('/tarot/goc-viet/'+id+'/');return}id?one(id):list()}
   window.addEventListener('hashchange',route);route();
   window.onPostsUpdate=function(){setPosts();route()};
 })();

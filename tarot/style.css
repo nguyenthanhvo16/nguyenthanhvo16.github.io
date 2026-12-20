@@ -155,3 +155,23 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
 .article .cover{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border:2px solid var(--line);border-radius:16px;margin:0 0 22px}
 
 .hero .eyebrow{color:#1f1b2e}
+
+/* la-bai */
+.crumbs{font:600 13px var(--sans);color:var(--muted);margin:18px 0 0}.crumbs a{color:inherit}
+.cp-top{display:grid;grid-template-columns:minmax(180px,260px) 1fr;gap:24px;align-items:start;margin:14px 0 28px}
+@media(max-width:640px){.cp-top{grid-template-columns:1fr;justify-items:center}.cp-top>div{width:100%}}
+.cp-img{width:100%;max-width:260px;height:auto;border:3px solid var(--line);border-radius:22px;box-shadow:var(--pop);display:block}
+.cp-h1{font:800 clamp(30px,6vw,46px)/1.1 var(--sans);letter-spacing:-.02em;margin:4px 0 16px}.cp-en{font-weight:600;color:var(--ink-soft);font-size:.55em;white-space:nowrap}
+.cp-h2{font:800 17px var(--sans);margin:8px 0 6px}
+.cp-box{background:var(--surface);border:2px solid var(--line);border-radius:16px;padding:14px 16px;box-shadow:3px 3px 0 var(--line);margin:0 0 12px}
+.cp-box p{margin:6px 0 0;font-size:15.5px;line-height:1.75}
+.cp-tag{display:inline-block;font:700 12px var(--sans);padding:3px 12px;border-radius:99px;border:2px solid var(--line);background:var(--mint);color:#1f1b2e}.cp-tag.rev{background:var(--coral)}
+.cp-area h3{font:800 20px var(--sans);margin:22px 0 10px}
+.cp-cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:640px){.cp-cols{grid-template-columns:1fr}}
+.cp-cols .cp-box{margin:0}
+.cp-adv{margin-top:10px!important;padding-top:10px;border-top:1.5px dashed var(--soft-line)}.cp-adv i{display:block;font:700 11.5px var(--sans);letter-spacing:.08em;text-transform:uppercase;font-style:normal;color:var(--muted);margin-bottom:3px}
+.cp-cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0}.cp-cta .btn{margin:0}
+.cp-nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:8px 0 26px}.cp-nav .btn{margin:0}
+.cp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:14px;margin:0 0 30px}
+.cp-thumb{text-decoration:none;color:inherit;text-align:center;font:600 13px/1.3 var(--sans)}.cp-thumb img{width:100%;height:auto;border:2px solid var(--line);border-radius:12px;box-shadow:3px 3px 0 var(--line);display:block;margin-bottom:6px;transition:transform .15s}.cp-thumb:hover img{transform:translate(-2px,-2px)}
+.tip{font-size:13px;color:var(--muted);margin-top:18px}
