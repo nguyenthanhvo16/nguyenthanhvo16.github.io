@@ -65,7 +65,7 @@ def head(title, desc, path, image=None, typ="article", ld=None):
            '<meta property="og:image" content="%s">' % img,
            '<meta name="twitter:card" content="summary_large_image">',
            '<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Mali:wght@500;600&display=swap" rel="stylesheet">',
-           '<link rel="stylesheet" href="/tarot/style.css">',
+           '<link rel="stylesheet" href="/tarot/style.css?v=20261220b">',
            '<script src="/tarot/ga.js"></script>']
     for block in (ld or []):
         out.append('<script type="application/ld+json">%s</script>' % json.dumps(block, ensure_ascii=False))
