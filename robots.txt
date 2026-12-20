@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /tarot/viet-bai/
+
+Sitemap: https://nguyenthanhvo16.github.io/tarot/sitemap.xml
