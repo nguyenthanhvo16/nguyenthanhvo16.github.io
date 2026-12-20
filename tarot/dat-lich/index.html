@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đặt lịch xem bài · Chuyện người Nguyên kể</title>
+<meta name="description" content="Để lại vài dòng, Nguyên sẽ nhắn lại để hẹn lịch xem Tarot.">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Mali:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tarot/style.css">
+<script src="/tarot/ga.js"></script>
+<style>
+  .fm{max-width:560px}
+  .fm label{display:block;font:700 14px var(--sans);margin:16px 0 6px}
+  .fm .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+  .fm textarea{min-height:110px}
+  .ok{background:var(--mint);color:#1f1b2e;border:2px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--pop)}
+  .ok h2{margin:0 0 8px;font:800 24px var(--sans)}
+  .priv{font-size:13.5px;color:var(--muted);margin-top:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="nav">
+    <a class="brand" href="/tarot/">Chuyện người Nguyên kể</a>
+    <nav><a class="opt" href="/tarot/">Trang chủ</a><a href="/tarot/thong-diep/">Hôm nay</a><a href="/tarot/goc-viet/">Góc viết</a><a href="/tarot/ve-nguyen/">Về Nguyên</a><a href="/tarot/hanh-phuc-tu-than/">Hạnh phúc</a><a href="/tarot/gan-ket-cong-viec/">Đi làm</a></nav>
+  </header>
+
+  <section class="hero" style="padding-bottom:14px">
+    <p class="eyebrow">Đặt lịch xem bài</p>
+    <h1 style="font-size:clamp(34px,8vw,56px)">Để lại vài dòng,<br>mình <span class="hl">nhắn lại bạn</span>.</h1>
+    <p>Bạn chỉ cần cho mình biết bạn là ai, liên hệ qua đâu và muốn xem online hay offline. Mình sẽ nhắn lại để chốt thời gian và địa điểm phù hợp.</p>
+  </section>
+
+  <div class="article fm" id="box" style="padding:clamp(18px,4vw,30px)">
+    <form id="f" autocomplete="on">
+      <label for="n">Tên bạn muốn mình gọi</label>
+      <input id="n" required maxlength="100" placeholder="VD: Lan">
+      <label for="c">Cách liên hệ (Zalo, số điện thoại hoặc email)</label>
+      <input id="c" required maxlength="150" placeholder="Mình sẽ nhắn bạn qua đây">
+      <label for="t">Bạn muốn xem theo hình thức nào</label>
+      <select id="t"><option>Online</option><option>Offline (gặp trực tiếp)</option><option>Nào cũng được</option></select>
+      <label for="w">Thời gian bạn tiện (không bắt buộc)</label>
+      <input id="w" maxlength="150" placeholder="VD: tối thứ 6, cuối tuần">
+      <label for="m">Bạn muốn kể thêm gì không (không bắt buộc)</label>
+      <textarea id="m" maxlength="1000" placeholder="Vài dòng về điều bạn đang băn khoăn, càng rõ mình càng chuẩn bị tốt"></textarea>
+      <div class="hp" aria-hidden="true"><label>Đừng điền ô này<input id="h" tabindex="-1" autocomplete="off"></label></div>
+      <button class="btn mint" id="s" style="margin-top:20px">Gửi đặt lịch</button>
+      <p class="priv"><a href="https://www.facebook.com/tarotdaocungnguyen/" target="_blank" rel="noopener" style="font-weight:700">Hoặc nhắn thẳng qua page Facebook →</a></p>
+      <p class="priv">Thông tin của bạn chỉ để mình liên hệ lại, mình không chia sẻ cho ai.</p>
+    </form>
+    <div id="o"></div>
+  </div>
+  <footer class="footer">© Chuyện người Nguyên kể</footer>
+</div>
+<script src="/tarot/blog-api.js"></script>
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  $('f').onsubmit=function(e){
+    e.preventDefault();
+    var b=$('s');b.disabled=true;b.textContent='Đang gửi...';
+    fetch(window.BLOG_API,{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify({action:'book',name:$('n').value,contact:$('c').value,hinh_thuc:$('t').value,when:$('w').value,note:$('m').value,website:$('h').value})})
+    .then(function(r){return r.json()}).then(function(r){
+      if(!r.ok)throw new Error(r.error||'');
+      window.track&&window.track('dat_lich_gui',{hinh_thuc:$('t').value});
+      $('box').innerHTML='<div class="ok"><h2>Mình nhận được rồi.</h2><p>Cảm ơn '+$('n').value.replace(/[<>&]/g,'')+'. Mình sẽ nhắn lại bạn qua cách liên hệ bạn để lại, thường trong vòng một hai ngày.</p><a class="btn" href="/tarot/goc-viet/" style="margin-top:10px">Đọc chuyện của Nguyên trong lúc chờ</a></div>';
+    }).catch(function(err){
+      b.disabled=false;b.textContent='Gửi đặt lịch';
+      $('o').innerHTML='<div class="note" style="margin-top:14px;background:var(--accent-soft)">'+(err.message==='busy'?'Hôm nay mình đã nhận khá nhiều lượt, bạn thử lại sau nhé.':'Chưa gửi được. Bạn thử lại sau một chút nhé.')+'</div>';
+    });
+  };
+})();
+</script>
+</body>
+</html>
