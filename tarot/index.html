@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chuyện người Nguyên kể</title>
+<meta name="description" content="Góc nhỏ của Nguyên: những công cụ nhìn lại mình, chuyện tarot và vài dòng tản mạn.">
+<meta property="og:title" content="Chuyện người Nguyên kể">
+<meta property="og:image" content="https://nguyenthanhvo16.github.io/tarot/images/og.jpg">
+<meta property="og:description" content="Công cụ nhìn lại mình, tarot và những dòng tản mạn.">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Mali:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tarot/style.css">
+<script src="/tarot/ga.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="nav">
+    <a class="brand" href="/tarot/">Chuyện người Nguyên kể</a>
+    <nav><a class="opt" href="/tarot/" aria-current="page">Trang chủ</a><a href="/tarot/thong-diep/">Hôm nay</a><a href="/tarot/goc-viet/">Góc viết</a><a href="/tarot/ve-nguyen/">Về Nguyên</a><a href="/tarot/hanh-phuc-tu-than/">Hạnh phúc</a><a href="/tarot/gan-ket-cong-viec/">Đi làm</a></nav>
+  </header>
+
+  <section class="hero">
+    <p class="eyebrow">Góc nhỏ của Nguyên</p>
+    <h1>Ngồi xuống đi,<br>mình kể bạn nghe <span class="hl">vài chuyện</span>.</h1>
+    <p>Chuyện những lá bài tarot, trải bài theo năm sinh, vài dòng tản mạn, và hai góc nhỏ để nhìn lại hạnh phúc và công việc của mình.</p>
+    <div class="cta"><a class="btn" href="/tarot/thong-diep/">Rút bài hôm nay</a><a class="btn ghost" href="/tarot/goc-viet/">Đọc chuyện mới →</a><a class="btn ghost" href="/tarot/ve-nguyen/">Về Nguyên</a><a class="btn mint" href="/tarot/dat-lich/" data-pos="trang-chu">Đặt lịch xem bài</a></div>
+  </section>
+
+  <img class="hero-img" src="/tarot/images/hero.webp" alt="Bàn viết bên cửa sổ lúc hoàng hôn Sài Gòn: sổ tay, tách cà phê, máy ảnh và một lá bài tarot" onerror="this.remove()">
+
+  <div class="ticker"><div>Tarot · Trải bài theo năm sinh · Thuỷ nghịch hành · Tản mạn · Hạnh phúc tự thân · Đi làm có ổn không · Tarot · Trải bài theo năm sinh · Thuỷ nghịch hành · Tản mạn · Hạnh phúc tự thân · Đi làm có ổn không · </div></div>
+
+
+  <section id="cong-cu">
+    <h2 class="sec">Hai góc nhỏ để nhìn lại mình</h2>
+    <div class="grid">
+      <a class="card c1" href="/tarot/hanh-phuc-tu-than/">
+        <span class="tag">3 phút · 9 mặt cuộc sống</span>
+        <h3>Mức độ hạnh phúc tự thân</h3>
+        <p>Nhìn lại 9 mặt của cuộc sống theo khung GNH và xem dạo này mình đang thế nào.</p>
+        <div class="stat" data-stat="hp"></div>
+        <span class="go">Làm thử →</span>
+      </a>
+      <a class="card gold" href="/tarot/gan-ket-cong-viec/">
+        <span class="tag">9 câu · 2 tuần vừa qua</span>
+        <h3>Dạo này đi làm có ổn không?</h3>
+        <p>Soi lại 2 tuần ở công việc qua 9 mảng và chọn ra 2 mảng đáng để ý nhất.</p>
+        <div class="stat" data-stat="gk"></div>
+        <span class="go">Làm thử →</span>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <a class="card c3 wide" href="/tarot/thong-diep/">
+      <span class="tag">Mỗi ngày một lá</span>
+      <h3>Thông điệp hôm nay</h3>
+      <p>Rút một lá tarot cho ngày mới, kèm lời nhắc từ bầu trời như Thuỷ nghịch hành.</p>
+      <span class="go">Rút bài →</span>
+    </a>
+  </section>
+
+  <section>
+    <h2 class="sec">Bầu trời dạo này</h2>
+    <div class="astro" id="astro" style="margin-bottom:12px"></div>
+    <a class="chip" style="text-decoration:none" href="/tarot/thong-diep/">Xem thêm ở trang Hôm nay →</a>
+  </section>
+
+  <section>
+    <h2 class="sec">Trải bài theo năm sinh</h2>
+    <p style="color:var(--ink-soft);margin-top:-6px">Nhập năm sinh của bạn để đọc lá bài dành cho người sinh năm đó.</p>
+    <form id="yf" style="display:flex;gap:8px;max-width:380px;margin-bottom:14px;align-items:center">
+      <input id="yi" type="number" min="1940" max="2025" placeholder="VD: 1995" required style="flex:1">
+      <button class="btn mint" style="margin:0">Xem</button>
+    </form>
+    <div class="chips" id="yc"></div>
+    <p><a href="/tarot/goc-viet/?cat=Trải bài chung" style="font-weight:700;display:inline-block;padding:10px 0">Trải bài chung cho mọi người →</a></p>
+  </section>
+
+  <section>
+    <h2 class="sec">Mới viết</h2>
+    <div class="post-list" id="latest"></div>
+    <p><a href="/tarot/goc-viet/" style="font-weight:700;display:inline-block;padding:10px 0">Xem tất cả bài viết →</a></p>
+  </section>
+
+  <footer class="footer">© Chuyện người Nguyên kể</footer>
+</div>
+<script src="/tarot/posts.js"></script>
+<script src="/tarot/blog-api.js"></script>
+<script src="/tarot/astro.js"></script>
+<script src="/tarot/stats.js"></script>
+<script>
+  window.renderAstro(document.getElementById('astro'),60);
+  var yc=document.getElementById('yc');
+  for(var y=2005;y>=1980;y-=5)yc.innerHTML+='<a class="chip" style="text-decoration:none" href="/tarot/goc-viet/?cat=Trải bài theo năm sinh&nam='+y+'">'+y+'</a>';
+  document.getElementById('yf').onsubmit=function(e){e.preventDefault();window.track('xem_nam_sinh',{nam:document.getElementById('yi').value});location.href='/tarot/goc-viet/?cat='+encodeURIComponent('Trải bài theo năm sinh')+'&nam='+document.getElementById('yi').value};
+  var fmt=function(d){var p=d.split('-');return p[2]+'/'+p[1]+'/'+p[0]};
+  function latest(){document.getElementById('latest').innerHTML=window.ALL_POSTS().slice(0,3).map(function(p){
+    return '<a class="post" href="/tarot/goc-viet/#'+p.id+'"><img class="pc" src="'+window.COVER(p)+'" alt=""><div class="meta">'+p.cat+' · '+fmt(p.date)+'</div><h3>'+p.title+'</h3><p>'+p.excerpt+'</p></a>';
+  }).join('')}
+  latest();window.onPostsUpdate=latest;
+</script>
+<script src="/tarot/book.js"></script>
+</body>
+</html>
