@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Viết bài · Chuyện người Nguyên kể</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Mali:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tarot/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="nav">
+    <a class="brand" href="/tarot/">Chuyện người Nguyên kể</a>
+    <nav><a class="opt" href="/tarot/">Trang chủ</a><a href="/tarot/thong-diep/">Hôm nay</a><a href="/tarot/goc-viet/">Góc viết</a><a href="/tarot/ve-nguyen/">Về Nguyên</a><a href="/tarot/hanh-phuc-tu-than/">Hạnh phúc</a><a href="/tarot/gan-ket-cong-viec/">Đi làm</a></nav>
+  </header>
+
+  <h2 class="sec" style="margin-top:24px">Viết bài mới</h2>
+  <div class="note" id="note">Trang dành cho admin. Bài được lưu nháp ngay trên trình duyệt này. Bấm <b>Xem thử</b> để đọc như người đọc, bấm <b>Đăng bài</b> để bài hiện cho mọi người ngay, không cần deploy lại.</div>
+
+
+  <div class="article" style="padding:clamp(18px,4vw,32px)">
+    <label for="w">Có sẵn file Word? Tải lên (.docx), web tự điền tiêu đề, tiêu đề nhỏ, in đậm, danh sách, bảng</label>
+    <input id="w" type="file" accept=".docx">
+    <label for="t">Tiêu đề</label>
+    <input id="t" placeholder="Chuyện hôm nay là gì...">
+    <div class="row">
+      <div><label for="c">Chuyên mục</label>
+        <select id="c"><option>Tarot</option><option>Trải bài theo năm sinh</option><option>Trải bài chung</option><option>Tản mạn</option></select></div>
+      <div><label for="d">Ngày</label><input id="d" type="date"></div>
+    </div>
+    <label for="u">Năm sinh (chỉ dùng cho Trải bài theo năm sinh)</label><input id="u" type="number" min="1940" max="2025" placeholder="VD: 1995">
+    <label for="g">Ảnh bìa (bắt buộc, ảnh ngang 16:9 đẹp nhất; web tự cắt và nén)</label>
+    <input id="g" type="file" accept="image/*">
+    <img id="gp" alt="" style="display:none;width:100%;max-width:420px;aspect-ratio:16/9;object-fit:cover;border:2px solid var(--line);border-radius:14px;margin:8px 0">
+    <label for="e">Tóm tắt một dòng</label>
+    <input id="e" placeholder="Hiện ở danh sách bài">
+    <label for="b">Nội dung (Enter hai lần để sang đoạn mới; "## " tiêu đề lớn, "### " tiêu đề nhỏ, "- " gạch đầu dòng, "**chữ**" in đậm, "> " trích dẫn, "| a | b |" bảng)</label>
+    <textarea id="b" placeholder="Kể từ một khoảnh khắc thật..."></textarea>
+    <label for="k">Mã admin (chỉ lưu trên máy này)</label>
+    <input id="k" type="password" autocomplete="off" placeholder="Nhập mã admin để đăng bài">
+    <button class="btn" id="prev">Xem thử</button>
+    <button class="btn" id="pub" style="background:var(--mint)">Đăng bài</button>
+    <button class="btn ghost" id="code">Lấy mã (dán posts.js)</button>
+    <button class="btn ghost" id="clear">Xoá nháp</button>
+  </div>
+
+  <h2 class="sec" style="margin-top:8px">Bài đã đăng</h2>
+  <div id="mine" class="post-list"><p style="color:var(--muted)">Đang tải...</p></div>
+  <div id="out"></div>
+  <footer class="footer">© Chuyện người Nguyên kể</footer>
+</div>
+<script src="/tarot/blog-api.js"></script>
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)}, F=['t','c','d','e','b','u'];
+  var esc=function(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')};
+  function inl(x){return esc(x).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>')}
+  function html(txt){
+    return txt.split(/\n{2,}/).map(function(x){x=x.trim();if(!x)return'';
+      if(x.indexOf('### ')===0)return'<h3>'+inl(x.slice(4))+'</h3>';
+      if(x.indexOf('## ')===0)return'<h2>'+inl(x.slice(3))+'</h2>';
+      if(x.indexOf('> ')===0)return'<blockquote>'+inl(x.slice(2))+'</blockquote>';
+      if(x.indexOf('- ')===0)return'<ul>'+x.split('\n').map(function(l){return'<li>'+inl(l.replace(/^- /,''))+'</li>'}).join('')+'</ul>';
+      if(x.charAt(0)==='|')return'<div class="tbl"><table>'+x.split('\n').map(function(l,i){var c=l.replace(/^\|\s*|\s*\|\s*$/g,'').split(/\s*\|\s*/),t=i?'td':'th';return'<tr>'+c.map(function(v){return'<'+t+'>'+inl(v)+'</'+t+'>'}).join('')+'</tr>'}).join('')+'</table></div>';
+      return'<p>'+inl(x).replace(/\n/g,'<br>')+'</p>'}).join('');
+  }
+  /* ---- đọc file .docx ngay trên trình duyệt (không gửi đi đâu) ---- */
+  function unzip(buf){
+    var v=new DataView(buf),u=new Uint8Array(buf),i=buf.byteLength-22;
+    while(i>=0&&v.getUint32(i,true)!==0x06054b50)i--;
+    var n=v.getUint16(i+10,true),p=v.getUint32(i+16,true),files={};
+    for(var k=0;k<n;k++){
+      var m=v.getUint16(p+10,true),cs=v.getUint32(p+20,true),nl=v.getUint16(p+28,true),el=v.getUint16(p+30,true),cl=v.getUint16(p+32,true),lo=v.getUint32(p+42,true);
+      var name=new TextDecoder().decode(u.subarray(p+46,p+46+nl));
+      var ds=lo+30+v.getUint16(lo+26,true)+v.getUint16(lo+28,true);
+      files[name]={m:m,d:u.subarray(ds,ds+cs)};
+      p+=46+nl+el+cl;
+    }
+    return files;
+  }
+  function inflate(f){
+    if(f.m===0)return Promise.resolve(f.d);
+    var ds=new DecompressionStream('deflate-raw'),w=ds.writable.getWriter();w.write(f.d);w.close();
+    return new Response(ds.readable).arrayBuffer().then(function(b){return new Uint8Array(b)});
+  }
+  var WN='http://schemas.openxmlformats.org/wordprocessingml/2006/main';
+  function kids(el,name){return Array.prototype.filter.call(el.childNodes,function(c){return c.localName===name})}
+  function ptext(p,fmt){
+    var out='',cur='';
+    function flush(){if(cur){out+=cur.trim()?'**'+cur.trim()+'**'+(/\s$/.test(cur)?' ':''):cur;cur=''}}
+    kids(p,'r').forEach(function(r){
+      var rp=kids(r,'rPr')[0],b=false;
+      if(rp){var be=kids(rp,'b')[0];b=!!be&&be.getAttributeNS(WN,'val')!=='0'&&be.getAttributeNS(WN,'val')!=='false'}
+      var t='';
+      Array.prototype.forEach.call(r.childNodes,function(c){if(c.localName==='t')t+=c.textContent;else if(c.localName==='br'||c.localName==='tab')t+=' '});
+      if(b&&fmt)cur+=t;else{flush();out+=t}
+    });
+    flush();return out.replace(/\s+/g,' ').trim();
+  }
+  function docxToPost(xml){
+    var doc=new DOMParser().parseFromString(xml,'application/xml'),body=doc.getElementsByTagNameNS(WN,'body')[0],head=[],blocks=[],seenH=false;
+    Array.prototype.forEach.call(body.childNodes,function(n){
+      if(n.localName==='tbl'){
+        var rows=kids(n,'tr').map(function(tr){return '| '+kids(tr,'tc').map(function(tc){return kids(tc,'p').map(function(q){return ptext(q,false)}).join(' ').replace(/\|/g,'/')}).join(' | ')+' |'});
+        if(rows.length)blocks.push(rows.join('\n'));return;
+      }
+      if(n.localName!=='p')return;
+      var pp=kids(n,'pPr')[0],st=pp&&kids(pp,'pStyle')[0],sty=st?st.getAttributeNS(WN,'val'):'',list=pp&&kids(pp,'numPr')[0];
+      var t=ptext(n,sty!=='Heading1'&&sty!=='Heading2'&&sty!=='Title');
+      if(!t)return;
+      if(sty==='Heading1'){seenH=true;blocks.push('## '+t)}
+      else if(sty==='Heading2'||sty==='Heading3'){seenH=true;blocks.push('### '+t)}
+      else if(!seenH&&sty!=='ListBullet'&&!list)head.push({sty:sty,t:t});
+      else if(sty==='ListBullet'||list||/^List/.test(sty)){var last=blocks[blocks.length-1];if(last&&last.indexOf('- ')===0)blocks[blocks.length-1]+='\n- '+t;else blocks.push('- '+t)}
+      else blocks.push(t);
+    });
+    var title=head.filter(function(h){return h.sty==='Title'})[0];
+    var low=function(s){s=s.toLowerCase();return s.charAt(0).toUpperCase()+s.slice(1)};
+    var year=(head.map(function(h){return h.t}).join(' ').match(/\b(19[4-9]\d|200\d)\b/)||[])[0];
+    return {title:title?low(title.t.replace(/\*\*/g,'')):'',excerpt:(head.filter(function(h){return h.sty!=='Title'&&h.t.length>20&&h.t.indexOf('•')<0})[0]||{t:''}).t.replace(/\*\*/g,''),year:year||'',body:blocks.join('\n\n')};
+  }
+  $('w').onchange=function(){
+    var f=this.files[0];if(!f)return;
+    if(!window.DecompressionStream){msg('Trình duyệt này chưa đọc được file Word. Dùng Chrome hoặc Safari bản mới.',false);return}
+    f.arrayBuffer().then(function(buf){
+      var z=unzip(buf);if(!z['word/document.xml'])throw 0;
+      return inflate(z['word/document.xml'])
+    }).then(function(d){
+      var r=docxToPost(new TextDecoder().decode(d));
+      if(!r.body)throw 0;
+      if(r.title)$('t').value=r.title+(r.year&&r.title.indexOf(r.year)<0?' · sinh năm '+r.year:'');
+      if(r.excerpt&&!$('e').value)$('e').value=r.excerpt.charAt(0)+r.excerpt.slice(1).toLowerCase();
+      if(r.year){$('u').value=r.year;$('c').value='Trải bài theo năm sinh'}
+      $('b').value=r.body;
+      F.forEach(function(k){$(k).dispatchEvent(new Event('input'))});
+      msg('Đã đọc file Word. Kiểm tra lại tiêu đề, tóm tắt, rồi bấm Xem thử và Đăng bài.',true);
+    }).catch(function(){msg('Không đọc được file này. Hãy dùng file .docx (không phải .doc).',false)});
+  };
+  function slug(s){return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'bai-moi'}
+  try{var s=JSON.parse(localStorage.getItem('cnnk_draft')||'{}');F.forEach(function(k){if(s[k])$(k).value=s[k]})}catch(e){}
+  if(!$('d').value)$('d').value=new Date().toISOString().slice(0,10);
+  F.forEach(function(k){$(k).addEventListener('input',function(){try{var o={};F.forEach(function(j){o[j]=$(j).value});localStorage.setItem('cnnk_draft',JSON.stringify(o))}catch(e){}})});
+  $('prev').onclick=function(){
+    $('out').innerHTML='<article class="article"><div style="color:var(--muted);font-size:14px">'+esc($('c').value)+' · '+$('d').value+'</div><h1>'+esc($('t').value||'(chưa có tiêu đề)')+'</h1>'+(cover?'<img class="cover" src="'+cover+'" alt="">':'')+'<div class="body">'+html($('b').value)+'</div></article>';
+    $('out').scrollIntoView({behavior:'smooth'});
+  };
+  $('code').onclick=function(){
+    var p={id:slug($('t').value),title:$('t').value,date:$('d').value,cat:$('c').value,nam:$('u').value||undefined,excerpt:$('e').value,body:html($('b').value)};
+    var js=JSON.stringify(p,null,2)+',\n';
+    $('out').innerHTML='<div class="article"><p>Dán đoạn này vào <b>đầu</b> mảng trong <code>posts.js</code>:</p><textarea id="js" style="min-height:220px;font-family:monospace;font-size:13px" readonly></textarea><button class="btn" id="cp">Sao chép</button></div>';
+    $('js').value=js;
+    $('cp').onclick=function(){$('js').select();document.execCommand('copy');$('cp').textContent='Đã chép'};
+  };
+  $('clear').onclick=function(){if(confirm('Xoá toàn bộ nháp?')){try{localStorage.removeItem('cnnk_draft')}catch(e){}F.forEach(function(k){if(k!=='c'&&k!=='d')$(k).value=''});$('out').innerHTML=''}};
+  /* ---- đăng bài qua Google Sheet ---- */
+  var API=window.BLOG_API, editId=null, mine=[], cover='';
+  function showCover(){var im=$('gp');if(cover){im.src=cover;im.style.display='block'}else{im.removeAttribute('src');im.style.display='none'}}
+  $('g').onchange=function(){
+    var f=this.files[0];if(!f)return;
+    var url=URL.createObjectURL(f),im=new Image();
+    im.onload=function(){
+      var W=800,H=450,sw=im.width,sh=im.height,r=W/H,cw=sw,ch=sh;
+      if(sw/sh>r)cw=sh*r;else ch=sw/r;
+      var out='',q=.82,w=W;
+      while(true){
+        var cv=document.createElement('canvas');cv.width=w;cv.height=Math.round(w/r);
+        cv.getContext('2d').drawImage(im,(sw-cw)/2,(sh-ch)/2,cw,ch,0,0,cv.width,cv.height);
+        out=cv.toDataURL('image/jpeg',q);
+        if(out.length<=44000||w<=320)break;
+        if(q>.45)q-=.08;else{w=Math.round(w*.85);q=.7}
+      }
+      URL.revokeObjectURL(url);
+      if(out.length>45000){msg('Ảnh này khó nén nhỏ hơn. Thử ảnh khác.',false);return}
+      cover=out;showCover();
+    };
+    im.onerror=function(){msg('Không đọc được ảnh này.',false)};
+    im.src=url;
+  };
+  try{$('k').value=localStorage.getItem('cnnk_key')||''}catch(e){}
+  $('k').addEventListener('input',function(){try{localStorage.setItem('cnnk_key',$('k').value)}catch(e){}});
+  function call(body){return fetch(API,{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify(body)}).then(function(r){return r.json()})}
+  function msg(t,ok){$('out').innerHTML='<div class="note" style="background:'+(ok?'var(--mint)':'var(--accent-soft)')+';color:#1f1b2e">'+t+'</div>';$('out').scrollIntoView({behavior:'smooth',block:'center'})}
+  function loadMine(){
+    if(!API){$('mine').innerHTML='<p>Chưa nối Google Sheet (điền địa chỉ vào <code>blog-api.js</code>).</p>';return}
+    fetch(API+'?posts=1').then(function(r){return r.json()}).then(function(d){
+      mine=d.posts||[];
+      $('mine').innerHTML=mine.map(function(p,i){return '<div class="post"><div class="meta">'+esc(p.cat)+' · '+esc(String(p.date).slice(0,10))+'</div><h3>'+esc(p.title)+'</h3><button class="btn ghost" data-e="'+i+'" style="margin:8px 8px 0 0;padding:6px 16px">Sửa</button><button class="btn ghost" data-d="'+i+'" style="margin:8px 0 0;padding:6px 16px">Xoá</button></div>'}).join('')||'<p style="color:var(--muted)">Chưa có bài nào đăng từ trang này.</p>';
+      $('mine').querySelectorAll('[data-e]').forEach(function(b){b.onclick=function(){var p=mine[b.dataset.e];editId=p.id;cover=p.cover||'';showCover();$('t').value=p.title;$('c').value=p.cat;$('d').value=String(p.date).slice(0,10);$('u').value=p.nam||'';$('e').value=p.excerpt;$('b').value=p.src||'';window.scrollTo({top:0,behavior:'smooth'});msg('Đang sửa bài: '+esc(p.title)+'. Bấm Đăng bài để lưu.',true)}});
+      $('mine').querySelectorAll('[data-d]').forEach(function(b){b.onclick=function(){var p=mine[b.dataset.d];if(!confirm('Xoá bài "'+p.title+'"? Không khôi phục được.'))return;call({action:'delete',key:$('k').value,id:p.id}).then(function(r){if(r.ok){try{localStorage.removeItem('cnnk_remote')}catch(e){}msg('Đã xoá.',true);loadMine()}else msg('Không xoá được: '+esc(r.error||'lỗi'),false)}).catch(function(){msg('Không kết nối được.',false)})}});
+    }).catch(function(){$('mine').innerHTML='<p>Không tải được danh sách.</p>'});
+  }
+  $('pub').onclick=function(){
+    if(!API){msg('Chưa nối Google Sheet. Điền địa chỉ vào blog-api.js trước.',false);return}
+    if(!$('t').value.trim()||!$('b').value.trim()){msg('Cần có tiêu đề và nội dung.',false);return}
+    if(!$('k').value){msg('Nhập mã admin trước.',false);return}
+    if(!cover){msg('Chọn ảnh bìa cho bài trước đã.',false);return}
+    var id=editId||slug($('t').value);
+    if(!editId&&mine.some(function(p){return p.id===id}))id=id+'-'+$('d').value;
+    var post={id:id,title:$('t').value.trim(),date:$('d').value,cat:$('c').value,nam:$('u').value||'',excerpt:$('e').value.trim(),body:html($('b').value),src:$('b').value,cover:cover};
+    $('pub').disabled=true;$('pub').textContent='Đang đăng...';
+    call({action:'post',key:$('k').value,post:post}).then(function(r){
+      if(r.ok){try{localStorage.removeItem('cnnk_remote');localStorage.removeItem('cnnk_draft')}catch(e){}editId=null;cover='';showCover();$('g').value='';msg('Đã đăng. Bài hiện ở <a href="/tarot/goc-viet/#'+encodeURIComponent(id)+'">Góc viết</a>.',true);F.forEach(function(k){if(k!=='c'&&k!=='d')$(k).value=''});loadMine()}
+      else msg(r.error==='key'?'Mã admin chưa đúng.':'Không đăng được: '+esc(r.error||'lỗi'),false);
+    }).catch(function(){msg('Không kết nối được tới Google Sheet.',false)}).then(function(){$('pub').disabled=false;$('pub').textContent='Đăng bài'});
+  };
+  loadMine();
+})();
+</script>
+</body>
+</html>
