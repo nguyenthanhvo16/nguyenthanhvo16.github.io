@@ -384,6 +384,16 @@ footer{margin-top:96px;padding-top:24px;border-top:1px solid var(--line);display
   gtag('js', new Date());
   gtag('config', 'G-M06VMBBMLH');
 </script>
+<style>
+/* Cổng sang trang Tarot */
+.tarot-gate{position:fixed;right:16px;bottom:16px;z-index:40;display:flex;align-items:center;gap:12px;padding:8px 18px 8px 8px;background:var(--surface-2);border:1px solid var(--accent);border-radius:40px 40px 14px 14px;box-shadow:0 10px 30px rgba(0,0,0,.35);transition:transform .2s}
+.tarot-gate:hover,.tarot-gate:focus-visible{transform:translateY(-3px)}
+.tarot-gate img{width:40px;height:60px;object-fit:cover;border-radius:20px 20px 6px 6px;display:block}
+.tarot-gate small{display:block;font-size:12px;color:var(--muted);line-height:1.3}
+.tarot-gate b{display:block;font-size:15px;font-weight:600;color:var(--text);line-height:1.4}
+@media(max-width:639px){.tarot-gate{right:10px;bottom:10px;gap:9px;padding:6px 14px 6px 6px}.tarot-gate img{width:30px;height:46px}.tarot-gate small{display:none}.tarot-gate b{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.tarot-gate{transition:none}}
+</style>
 </head>
 <body>
 
@@ -397,6 +407,7 @@ footer{margin-top:96px;padding-top:24px;border-top:1px solid var(--line);display
       <a href="#awards" data-vi="Giải thưởng">Awards</a>
       <a href="#about" data-vi="Về mình">About</a>
       <a href="#library" data-vi="Sản phẩm">Tools &amp; Training</a>
+      <a href="tarot/">Tarot</a>
     </nav>
     <div class="nav-right">
       <div class="lang" role="group" aria-label="Language">
@@ -408,6 +419,11 @@ footer{margin-top:96px;padding-top:24px;border-top:1px solid var(--line);display
     </div>
   </div>
 </header>
+
+<a class="tarot-gate" href="tarot/" onclick="typeof gtag==='function'&&gtag('event','click_open_tarot',{link_url:this.href})">
+  <img src="tarot/images/card-back.webp" alt="" width="40" height="60">
+  <span><small data-vi="Chuyện người Nguyên kể">Nguyên's other corner</small><b data-vi="Ghé góc Tarot →">Visit the Tarot room →</b></span>
+</a>
 
 <main id="top">
 
