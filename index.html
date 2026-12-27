@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nguyen Vo Thanh — Employee Experience · People & Culture</title>
-<meta name="description" content="Nguyen Vo Thanh — People & Culture professional working across Employee Experience, Internal Communication, Culture and Employee Engagement. Ho Chi Minh City.">
-<meta property="og:title" content="Nguyen Vo Thanh — Employee Experience · People & Culture">
-<meta property="og:description" content="I solve organizational problems through the lens of employee experience.">
+<title>Nguyen Vo — People &amp; Culture · Learning &amp; Development</title>
+<meta name="description" content="Nguyen Vo | Võ Thành Nguyên — People &amp; Culture · Learning &amp; Development · Organizational Development. TP. Hồ Chí Minh.">
+<meta property="og:title" content="Nguyen Vo — People &amp; Culture · Learning &amp; Development">
+<meta property="og:description" content="Cùng các tổ chức xây dựng môi trường làm việc tốt hơn.">
 <meta property="og:image" content="images/portrait.jpg">
-<meta name="theme-color" content="#0d110f">
+<meta name="theme-color" content="#e7e9ea">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230d110f'/><text x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='34' fill='%237fc8a0'>N</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -326,15 +326,6 @@ footer{margin-top:96px;padding-top:24px;border-top:1px solid var(--line);display
 .xp:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 
 /* beliefs -> cards */
-#believe .wrap{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
-#believe .section-head{grid-column:1/-1;margin-bottom:16px}
-#believe .belief{grid-column:span 2;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);padding:26px 26px 24px;display:block;transition:border-color .3s,background .3s}
-#believe .belief:nth-child(5),#believe .belief:nth-child(6){grid-column:span 3}
-#believe .belief:hover,#believe .belief.open{border-color:var(--line-2);background:var(--surface-2)}
-#believe .belief .num{font-size:13px;letter-spacing:.1em;display:block;margin-bottom:12px;color:var(--faint)}
-#believe .belief h3{font-size:clamp(21px,2.3vw,26px);line-height:1.25;padding-right:28px}
-#believe .belief p{font-size:15px}
-@media(max-width:899px){#believe .wrap{grid-template-columns:1fr}#believe .belief,#believe .belief:nth-child(5),#believe .belief:nth-child(6){grid-column:auto}}
 
 /* process -> tiles */
 .process{border-top:none;gap:14px}
@@ -394,6 +385,100 @@ footer{margin-top:96px;padding-top:24px;border-top:1px solid var(--line);display
 @media(max-width:639px){.tarot-gate{right:10px;bottom:10px;gap:9px;padding:6px 14px 6px 6px}.tarot-gate img{width:30px;height:46px}.tarot-gate small{display:none}.tarot-gate b{font-size:14px}}
 @media(prefers-reduced-motion:reduce){.tarot-gate{transition:none}}
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style id="theme-silver">
+/* Bạc (mệnh Kim) + xanh lá đậm, bố cục kiểu tạp chí */
+:root{
+  --bg:#e7e9ea;--bg-2:#dcdfe2;--surface:#f1f2f3;--surface-2:#d3d7da;
+  --line:rgba(15,56,36,.16);--line-2:rgba(15,56,36,.32);
+  --text:#0f3824;--muted:#33503f;--faint:#5a6f63;
+  --accent:#14573a;--accent-deep:#0f3824;--accent-soft:rgba(20,87,58,.08);
+  --radius:0px;--radius-sm:0px;
+  --serif:"Cormorant Garamond",Georgia,serif;--sans:"Source Serif 4",Georgia,serif;
+}
+body{font-weight:400}
+h1,h2,h3{font-weight:500}
+h2,.hero-display{text-transform:uppercase;letter-spacing:-.005em}
+h2{font-size:clamp(40px,7.5vw,84px);line-height:.98}
+html[lang="vi"] h2{line-height:1.12}
+h3{font-size:25px}
+html[lang="vi"] h3{line-height:1.25}
+.eyebrow,.btn,.tab,.lang button,.nav-cta,.nav-links,.panel small,.ask small,.feat .feat-eyebrow{font-family:"Be Vietnam Pro",system-ui,sans-serif}
+.eyebrow{font-weight:600}
+.eyebrow::before{display:none}
+.btn,.tab,.nav-cta,.lang,.lang button,.chip,.chain span,.evo span,.hero-badges span,.tarot-gate{border-radius:0!important}
+.btn{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.btn-primary,.lang button[aria-pressed="true"],.tab[aria-selected="true"],.evo span:last-of-type,.xp.open::after{color:#eef0f1!important}
+.btn-primary:hover{background:#0f3824}
+.nav.scrolled{background:rgba(231,233,234,.92)}
+@media(max-width:959px){.nav-links,.nav.open{background:rgba(231,233,234,.98)}}
+.tabs{background:rgba(220,223,226,.95)}
+.chip{color:var(--accent);border-color:var(--line)}
+.pillars div{background:rgba(255,255,255,.4)}
+.ic{border-radius:0;border-color:var(--line-2)}
+.shot img,.lib-thumb,.lib-thumb img,.feat,.card,.panel{border-radius:0!important}
+
+/* HERO: ảnh bên trái, tiêu đề lớn bên phải */
+.hero{padding:88px 0 32px;min-height:100svh;align-items:flex-start}
+.hero::before{display:none}
+.hero .wrap{max-width:1320px}
+.hero-display{font-family:var(--serif);font-weight:500;font-size:clamp(62px,9.4vw,140px);line-height:.9;margin-bottom:32px;color:var(--text)}
+.hero-name{font-size:13px;letter-spacing:.12em}
+.hero h1{font-size:clamp(28px,3vw,40px);text-transform:none;max-width:620px}
+.hero-photo{max-width:560px;display:grid;gap:12px}
+.hero-photo img{border-radius:0;box-shadow:none;border:0;}
+.hero-photo img:first-child{aspect-ratio:4/4.2}
+.hero-photo img.hero-wide{aspect-ratio:16/8;object-position:center}
+.hero-badges{position:static;pointer-events:auto;justify-content:flex-start;gap:28px;left:auto;right:auto}
+.hero-badges span{background:none;border:0;padding:0;color:var(--text);backdrop-filter:none;-webkit-backdrop-filter:none}
+.hero-badges b{font-size:30px;color:var(--text)}
+@media(min-width:960px){.hero-grid{grid-template-columns:1fr 1.1fr;gap:56px;align-items:stretch}.hero-main{display:flex;flex-direction:column;justify-content:space-between;padding:8px 0}.hero-photo{margin:0;max-width:none;order:-1;height:calc(100svh - 120px);min-height:520px;grid-template-rows:minmax(0,1.6fr) minmax(0,1fr) auto;align-self:start}.hero-photo img:first-child,.hero-photo img.hero-wide{aspect-ratio:auto;height:100%}.hero-display{font-size:clamp(62px,8.4vw,124px)}}
+
+
+/* hai web tự xây */
+.feat,.feat:hover{background:var(--surface);border:1px solid var(--line-2);color:var(--text)}
+.feat h3{font-weight:500;color:var(--text);text-transform:uppercase}
+.feat h3 em,.feat .feat-eyebrow{color:var(--accent)}
+.feat p{color:var(--muted)}
+.feat .btn{background:var(--accent)}
+
+/* LIÊN HỆ: nền xanh đen, chữ bạc */
+.contact{--text:#e4e7e8;--muted:#b9c2bd;--faint:#8d9a93;--line:rgba(228,231,232,.18);--line-2:rgba(228,231,232,.34);--accent:#cfd6d3;background:#0a1d13;color:var(--text)}
+.contact h2 em{color:#cfd6d3}
+
+/* nội dung mới */
+.hero-main h1{margin-top:0}
+.hero-ask{font-family:var(--serif);font-size:23px;line-height:1.45;color:var(--text);margin-top:28px;max-width:600px}
+.hero-text{margin-top:14px;max-width:600px}
+@media(min-width:960px){.hero-display{font-size:clamp(52px,5.8vw,88px);margin-bottom:14px}.hero .hero-main h1{font-size:clamp(26px,2.3vw,34px)}.hero-name{margin-bottom:12px}.hero-tags{margin-top:12px;font-size:14px}.hero-ask{font-size:20px;margin-top:14px;line-height:1.4}.hero-text{margin-top:8px;font-size:15px;line-height:1.6}.hero-main .cta-row{margin-top:16px}}
+.ed-list{list-style:none;border-top:1px solid var(--line-2)}
+.ed-list li{display:grid;grid-template-columns:52px 1fr;gap:6px 18px;padding:28px 0;border-bottom:1px solid var(--line-2)}
+.ed-list li>p{grid-column:2}
+@media(min-width:900px){.ed-list li{grid-template-columns:90px 1fr 1.15fr;gap:32px}.ed-list li>p{grid-column:auto}}
+.ed-num{font-family:var(--serif);font-size:34px;line-height:1;color:var(--accent)}
+.trio,.six{display:grid;gap:28px;margin:0 0 48px}
+.trio>div,.six>div{border-top:1px solid var(--text);padding-top:16px}
+.trio h3,.six h3{margin:6px 0}
+@media(min-width:800px){.trio{grid-template-columns:repeat(3,1fr)}.six{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1100px){.six{grid-template-columns:repeat(3,1fr)}}
+.lead-in{margin:0 0 16px}
+.pull{font-family:var(--serif);font-size:clamp(24px,3vw,34px);line-height:1.4;color:var(--text);max-width:820px;margin-top:48px}
+.sub-title{font-size:clamp(28px,4vw,42px);text-transform:uppercase;margin:56px 0 28px}
+.jr{display:grid;grid-template-columns:52px 1fr;gap:18px;padding:36px 0;border-top:1px solid var(--line-2)}
+.jr>div:not(.strip){min-width:0;max-width:780px}
+.jr>.strip{grid-column:1/-1;min-width:0}
+.jr p{margin-top:10px}.jr p b{color:var(--text);font-weight:600}
+.jr-tag{font-family:"Be Vietnam Pro",system-ui,sans-serif;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.job{display:grid;gap:8px 32px;padding:36px 0;border-top:1px solid var(--line-2)}
+.job>*{min-width:0}
+.job p{margin-top:8px}
+.job-when{font-family:var(--serif);font-size:24px;color:var(--text)}
+@media(min-width:900px){.job{grid-template-columns:220px 1fr}}
+.strip{margin-top:22px}
+.prose{max-width:720px}.prose p{margin-bottom:14px;font-size:17px}
+.plain{list-style:none;max-width:820px}.plain li{padding:14px 0;border-bottom:1px solid var(--line)}
+.contact-lead{max-width:640px;margin-top:18px}
+</style>
 </head>
 <body>
 
@@ -401,10 +486,10 @@ footer{margin-top:96px;padding-top:24px;border-top:1px solid var(--line);display
   <div class="wrap">
     <a href="#top" class="logo">Nguyen<span>.</span></a>
     <nav class="nav-links" id="navLinks" aria-label="Main">
-      <a href="#believe" data-vi="Niềm tin">Beliefs</a>
-      <a href="#think" data-vi="Cách nghĩ">How I think</a>
-      <a href="#work" data-vi="Dự án">Work</a>
-      <a href="#awards" data-vi="Giải thưởng">Awards</a>
+      <a href="#believe" data-vi="Quan điểm">Views</a>
+      <a href="#think" data-vi="Cách làm">How I work</a>
+      <a href="#work" data-vi="Công việc">Work</a>
+      <a href="#journey" data-vi="Hành trình">Journey</a>
       <a href="#about" data-vi="Về mình">About</a>
       <a href="#library" data-vi="Sản phẩm">Tools &amp; Training</a>
       <a href="tarot/">Tarot</a>
@@ -427,324 +512,67 @@ footer{margin-top:96px;padding-top:24px;border-top:1px solid var(--line);display
 
 <main id="top">
 
-<!-- HERO -->
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-main">
-    <p class="hero-name reveal"><b>Nguyen Vo Thanh</b> &nbsp;/&nbsp; Võ Thành Nguyên</p>
-    <h1 class="reveal" data-vi="Mình giải quyết vấn đề của tổ chức qua lăng kính <em>trải nghiệm nhân viên.</em>">I solve organizational problems through the lens of <em>employee experience.</em></h1>
-    <div class="hero-tags reveal"><span>Employee Experience</span><span>Internal Communication</span><span>People &amp; Culture</span></div>
-    <p class="hero-quote reveal" data-vi="Mình thích xử lý vấn đề tổ chức bằng một câu hỏi đơn giản: <em>điều này đang được trải nghiệm thế nào ở phía người lao động?</em>">I like to approach organizational problems with one simple question: <em>how is this actually experienced by the people doing the work?</em></p>
-    <div class="cta-row reveal">
-      <a href="#work" class="btn btn-primary" data-vi="Xem dự án <span aria-hidden='true'>→</span>">View work <span aria-hidden="true">→</span></a>
-      <a href="#contact" class="btn btn-ghost" data-vi="Liên hệ">Get in touch</a>
+    <div><p class="hero-display reveal" aria-hidden="true">People &amp;<br>Culture</p>
+    <p class="hero-name reveal"><b>Nguyen Vo</b> &nbsp;|&nbsp; Võ Thành Nguyên</p>
+    <h1 class="reveal" data-vi="Cùng các tổ chức xây dựng môi trường làm việc tốt hơn.">Helping organizations build better places to work.</h1>
+    <div class="hero-tags reveal"><span>People &amp; Culture</span><span>Learning &amp; Development</span><span>Organizational Development</span></div>
+    <p class="hero-ask reveal" data-vi="Mình quan tâm đến một câu hỏi: Điều gì khiến một người có thể làm việc tốt, phát triển và muốn gắn bó với tổ chức?">I care about one question: what helps a person do good work, grow and want to stay with an organization?</p><p class="hero-text reveal" data-vi="Mình thích tìm hiểu những vấn đề nằm phía sau trải nghiệm làm việc của nhân viên, từ cách tổ chức giao tiếp, xây dựng văn hóa, phát triển năng lực đến cách mọi người học hỏi và làm việc cùng nhau.">I like looking into what sits behind the employee experience: how an organization communicates, builds its culture and develops capability, and how people learn and work together.</p><p class="hero-text reveal" data-vi="Mình tin rằng khi con người phát triển, tổ chức cũng có thêm cơ hội để phát triển.">I believe that when people grow, the organization gets more chances to grow too.</p></div>
+    <div class="cta-row reveal"><a href="#work" class="btn btn-primary" data-vi="Xem những gì mình đã làm">See what I've done</a></div>
     </div>
-    </div>
-    <div class="hero-photo reveal"><img src="images/portrait.jpg" alt="Nguyen Vo Thanh"><div class="hero-badges"><span><b>4+</b> <i data-vi="năm P&amp;C">yrs P&amp;C</i></span><span><b>150</b> <i data-vi="người / sự kiện">people / event</i></span></div></div>
+    <div class="hero-photo reveal"><img src="images/portrait.jpg" alt="Nguyen Vo Thanh"><img class="hero-wide" src="images/restaff-yep.jpg" alt="Year End Party, Restaff"></div>
   </div>
 </section>
 
-<!-- BELIEFS -->
 <section id="believe" class="alt">
   <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow" data-vi="Điều mình tin">What I believe</span>
-      <h2 data-vi="Năm niềm tin dẫn đường.">Five beliefs that guide the work.</h2>
-    </div>
-    <div class="belief reveal"><span class="num">01</span><h3 data-vi="Con người là chiến lược.">People are the strategy.</h3><p data-vi="Hiệu suất bền vững đến từ an toàn tâm lý, không phải từ áp lực. Khi nhân viên được lắng nghe và thấy an toàn để lên tiếng, họ chủ động đóng góp.">Sustainable performance comes from psychological safety, not pressure. When people are heard and feel safe to speak up, they contribute proactively.</p></div>
-    <div class="belief reveal"><span class="num">02</span><h3 data-vi="Gắn kết là đòn bẩy kinh doanh, không phải sự kiện cho vui.">Engagement is a business lever, not a party.</h3><p data-vi="Mọi chương trình xuất phát từ một pain point thật của tổ chức — và nối trực tiếp với giữ chân nhân tài, hiệu suất và kết quả kinh doanh.">Every program starts from a real organizational pain point — and connects directly to retention, performance and business results.</p></div>
-    <div class="belief reveal"><span class="num">03</span><h3 data-vi="Văn hóa nằm ở những điểm chạm nhỏ.">Culture lives in small moments.</h3><p data-vi="Cách nhân viên được onboard, cách feedback diễn ra mỗi ngày, cách một thông điệp chạm tới người nhận — đó mới là giá trị thật của tổ chức.">How people are onboarded, how feedback happens daily, how a message lands — that's where an organization's real values show.</p></div>
-    <div class="belief reveal"><span class="num">04</span><h3 data-vi="Sự ghi nhận tạo nên cảm giác thuộc về.">Recognition creates belonging.</h3><p data-vi="Mình cá nhân hóa trải nghiệm — từ điểm chạm nhỏ đến khoảnh khắc lớn — để mỗi người thấy mình được trân trọng.">I personalize the experience — from small touchpoints to big moments — so each person feels valued.</p></div>
-    <div class="belief reveal"><span class="num">05</span><h3 data-vi="Niềm tin giữ tổ chức vững vàng.">Trust holds a company together.</h3><p data-vi="Sự tử tế phải nằm trong hệ thống — trong quy trình và cách công ty đối xử với con người, cả lúc thuận lợi lẫn lúc khó khăn.">Kindness has to live in the system — in the process and in how a company treats people, in good times and hard ones.</p></div>
+<div class="section-head"><span class="eyebrow reveal" data-vi="Quan điểm cá nhân">Point of view</span><h2 class="reveal" data-vi="Năm quan điểm khi làm People &amp; Culture">Five views I hold in People &amp; Culture</h2></div><ol class="ed-list"><li class="reveal"><span class="ed-num">01</span><h3 data-vi="Con người không đứng ngoài chiến lược.">People are not outside the strategy.</h3><p data-vi="Một tổ chức không thể phát triển bền vững nếu chỉ quan tâm đến kết quả mà bỏ qua những người tạo ra kết quả đó. Trải nghiệm làm việc, năng lực và mức độ gắn kết của nhân viên đều có ảnh hưởng đến hiệu quả tổ chức.">An organization cannot grow sustainably if it only cares about results and overlooks the people who create them. Work experience, capability and engagement all affect how well the organization performs.</p></li><li class="reveal"><span class="ed-num">02</span><h3 data-vi="Phát triển con người cũng là phát triển tổ chức.">Developing people is developing the organization.</h3><p data-vi="Đào tạo không chỉ để nhân viên biết thêm một kỹ năng. Điều quan trọng là họ có thể áp dụng điều đã học vào công việc, giải quyết vấn đề tốt hơn và tạo ra giá trị cho tổ chức.">Training is not only about learning one more skill. What matters is that people can apply it at work, solve problems better and create value for the organization.</p></li><li class="reveal"><span class="ed-num">03</span><h3 data-vi="Văn hóa nằm trong cách chúng ta làm việc mỗi ngày.">Culture lives in how we work every day.</h3><p data-vi="Văn hóa không chỉ nằm trong bộ giá trị cốt lõi hay những hoạt động nội bộ. Nó thể hiện qua cách quản lý giao việc, cách đồng nghiệp hỗ trợ nhau, cách phản hồi và cách tổ chức đối xử với con người.">Culture is not only in core values or internal activities. It shows in how managers delegate, how colleagues support each other, how feedback is given and how the organization treats people.</p></li><li class="reveal"><span class="ed-num">04</span><h3 data-vi="Lắng nghe là bước đầu tiên của mọi thay đổi.">Listening is the first step of any change.</h3><p data-vi="Đôi khi một chương trình không hiệu quả không phải vì cách tổ chức chưa đủ hấp dẫn, mà vì chúng ta chưa hiểu đúng nhu cầu. Mình thích quan sát, đặt câu hỏi và tìm hiểu trước khi đề xuất giải pháp.">Sometimes a programme falls short not because it was not attractive enough, but because we had not understood the need. I like to observe, ask and find out before proposing a solution.</p></li><li class="reveal"><span class="ed-num">05</span><h3 data-vi="Sự tử tế cần đi cùng tính thực tế.">Kindness needs to go with practicality.</h3><p data-vi="Quan tâm đến nhân viên không có nghĩa là đáp ứng mọi mong muốn. Đó là tìm được điểm cân bằng giữa nhu cầu của con người, khả năng của tổ chức và những điều thực sự có thể cải thiện.">Caring about employees does not mean meeting every wish. It means finding the balance between what people need, what the organization can do and what can really be improved.</p></li></ol>
   </div>
 </section>
 
-<!-- HOW I THINK -->
 <section id="think">
   <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow" data-vi="Cách mình nghĩ">How I think</span>
-      <h2 data-vi="Đặt đúng vấn đề trước khi làm.">Frame the problem before doing anything.</h2>
-    </div>
-    <div class="fw">
-      <div class="panel reveal">
-        <small data-vi="Cách mình giải quyết vấn đề">How I solve problems</small>
-        <div class="chain" data-vi="<span>Vấn đề</span><i>→</i><span>Con người</span><i>→</i><span>Insight</span><i>→</i><span>Giải pháp</span><i>→</i><span>Trải nghiệm</span><i>→</i><span>Kết quả</span>"><span>Problem</span><i>→</i><span>People</span><i>→</i><span>Insight</span><i>→</i><span>Intervention</span><i>→</i><span>Experience</span><i>→</i><span>Outcome</span></div>
-      </div>
-      <div class="panel reveal">
-        <small data-vi="Ba lăng kính trong mọi quyết định">Three lenses in every decision</small>
-        <div class="lenses" data-vi="<div>Nhu cầu kinh doanh</div><div>Nhu cầu nhân viên</div><div>Văn hóa</div>"><div>Business need</div><div>Employee need</div><div>Culture</div></div>
-      </div>
-    </div>
-    <ol class="process reveal">
-      <li><div><h3>Listen</h3><p data-vi="Hiểu con người trước khi thiết kế cho họ.">Understand people before designing for them.</p></div></li>
-      <li><div><h3>Understand</h3><p data-vi="Nối nhu cầu nhân viên với bối cảnh tổ chức và kinh doanh.">Connect employee needs with organizational and business context.</p></div></li>
-      <li><div><h3>Design</h3><p data-vi="Biến insight thành truyền thông, chương trình và trải nghiệm thực tế.">Turn insights into practical communication, programs and experiences.</p></div></li>
-      <li><div><h3>Activate</h3><p data-vi="Làm cho trải nghiệm dễ hiểu, dễ tham gia.">Make the experience easy to understand and join.</p></div></li>
-      <li><div><h3>Measure</h3><p data-vi="Nhìn vào mức tham gia, feedback, mức áp dụng và nhận thức.">Look at participation, feedback, adoption and perception.</p></div></li>
-      <li><div><h3>Learn</h3><p data-vi="Mỗi chương trình là đầu vào cho chương trình sau.">Every program becomes input for the next one.</p></div></li>
-    </ol>
-    <div class="ask">
-      <div class="no reveal"><small data-vi="Mình không chỉ hỏi">I don't just ask</small><p data-vi="Nên tổ chức hoạt động gì?">What activity should we organize?</p></div>
-      <div class="yes reveal"><small data-vi="Mình hỏi">I ask</small><p data-vi="Chúng ta đang giải quyết vấn đề gì của nhân viên hay của tổ chức?">What employee or organizational problem are we trying to solve?</p></div>
-    </div>
+<div class="section-head"><span class="eyebrow reveal" data-vi="Cách mình làm việc">How I work</span><h2 class="reveal" data-vi="Hiểu vấn đề trước khi tìm giải pháp.">Understand the problem before looking for a solution.</h2><p class="reveal" data-vi="Mình không bắt đầu bằng câu hỏi nên tổ chức hoạt động gì hay cần mở lớp đào tạo nào.">I do not start by asking which activity to run or which training to open.</p><p class="reveal" data-vi="Mình thường bắt đầu bằng việc tìm hiểu ba điều:">I usually start by finding out three things:</p></div><div class="trio"><div class="reveal"><h3>Business</h3><p data-vi="Tổ chức đang cần giải quyết vấn đề gì?">What problem does the organization need to solve?</p></div><div class="reveal"><h3>People</h3><p data-vi="Nhân viên và đội ngũ đang gặp khó khăn gì?">What are employees and teams struggling with?</p></div><div class="reveal"><h3>Culture</h3><p data-vi="Những thói quen, niềm tin và cách làm việc hiện tại đang ảnh hưởng thế nào?">How are current habits, beliefs and ways of working affecting things?</p></div></div><p class="lead-in reveal" data-vi="Từ đó, mình đi qua năm bước:">From there I go through five steps:</p><ol class="ed-list"><li class="reveal"><span class="ed-num">01</span><h3 data-vi="Listen – Lắng nghe">Listen</h3><p data-vi="Tìm hiểu bối cảnh thông qua trò chuyện, khảo sát, quan sát và dữ liệu nội bộ.">Learn the context through conversations, surveys, observation and internal data.</p></li><li class="reveal"><span class="ed-num">02</span><h3 data-vi="Understand – Thấu hiểu">Understand</h3><p data-vi="Phân tích vấn đề, tìm khoảng cách giữa kỳ vọng của tổ chức và trải nghiệm thực tế của nhân viên.">Analyse the problem and find the gap between what the organization expects and what employees actually experience.</p></li><li class="reveal"><span class="ed-num">03</span><h3 data-vi="Design – Thiết kế">Design</h3><p data-vi="Chuyển insight thành giải pháp phù hợp: chương trình phát triển, hoạt động văn hóa, truyền thông, đào tạo hoặc cải tiến trải nghiệm.">Turn insight into a fitting solution: a development programme, culture activity, communication, training or an experience improvement.</p></li><li class="reveal"><span class="ed-num">04</span><h3 data-vi="Activate – Triển khai">Activate</h3><p data-vi="Đưa giải pháp vào thực tế, phối hợp với các bên liên quan và tạo điều kiện để mọi người tham gia.">Put the solution into practice, work with stakeholders and make it possible for people to take part.</p></li><li class="reveal"><span class="ed-num">05</span><h3 data-vi="Evaluate – Đánh giá">Evaluate</h3><p data-vi="Nhìn lại phản hồi, mức độ tham gia, khả năng áp dụng và những thay đổi ghi nhận được.">Look back at feedback, participation, application and the changes observed.</p></li></ol><p class="pull reveal" data-vi="Mình không cho rằng mọi vấn đề đều có thể giải quyết bằng một chương trình. Đôi khi điều tổ chức cần là thay đổi cách giao tiếp, một quy trình rõ ràng hơn hoặc một cuộc trò chuyện đúng lúc.">I do not think every problem can be solved with a programme. Sometimes what an organization needs is a different way of communicating, a clearer process or a conversation at the right time.</p>
   </div>
 </section>
 
-<!-- WORK / TABS -->
 <section id="work" class="alt">
   <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow" data-vi="Công việc">Work</span>
-      <h2 data-vi="Giá trị trước. Bằng chứng sau. Rồi mới đến hành trình.">Value first. Proof next. Then the journey.</h2>
-      <p data-vi="Sự kiện chỉ là bằng chứng — câu chuyện thật là năng lực phía sau. Dữ liệu nội bộ đã được ẩn danh.">Events are only evidence — the real story is the capability behind them. Internal data is anonymized.</p>
-    </div>
-
-    <div class="tabs" role="tablist" aria-label="Work">
-      <button class="tab" role="tab" id="t-bring" aria-controls="p-bring" aria-selected="true" data-vi="Giá trị mình mang lại">What I bring</button>
-      <button class="tab" role="tab" id="t-awards" aria-controls="p-awards" aria-selected="false" data-vi="Giải thưởng">Awards</button>
-      <button class="tab" role="tab" id="t-cases" aria-controls="p-cases" aria-selected="false" data-vi="Case đặc sắc">Signature cases</button>
-      <button class="tab" role="tab" id="t-restaff" aria-controls="p-restaff" aria-selected="false">Restaff <small>2024–26</small></button>
-      <button class="tab" role="tab" id="t-zafago" aria-controls="p-zafago" aria-selected="false">Zafago <small>2023–24</small></button>
-      <button class="tab" role="tab" id="t-gosu" aria-controls="p-gosu" aria-selected="false">Gosu <small>2020–23</small></button>
-    </div>
-
-    <!-- TAB 1 -->
-    <div class="tabpanel" role="tabpanel" id="p-bring" aria-labelledby="t-bring">
-      <div class="grid grid-3">
-        <article class="card"><span class="num">01</span><h4 data-vi="Biến văn hóa thành đòn bẩy kinh doanh">I turn culture into a business lever</h4><p data-vi="Mọi chương trình mình thiết kế đều gắn với một pain point thật. Mình nối gắn kết nhân viên với giữ người, thương hiệu tuyển dụng và hiệu suất — không phải làm cho vui.">Every program I design ties back to a real pain point. I connect engagement to retention, employer brand and performance — not activity for its own sake.</p></article>
-        <article class="card"><span class="num">02</span><h4 data-vi="Đọc tổ chức trước khi thiết kế">I read the organization before designing</h4><p data-vi="Lắng nghe trước — khảo sát, trò chuyện, dữ liệu — để tìm khoảng cách giữa điều công ty nói và điều nhân viên trải nghiệm. Rồi mới thiết kế can thiệp.">I listen first — surveys, conversations, data — to find the gap between what a company says and what people experience. Then I design the intervention.</p></article>
-        <article class="card"><span class="num">03</span><h4 data-vi="Giữ người qua thay đổi">I hold people through change</h4><p data-vi="Trong những thời điểm nhạy cảm — tái cấu trúc, cắt phúc lợi — mình giữ truyền thông trung thực mà tử tế, bảo vệ cả niềm tin lẫn thương hiệu tuyển dụng.">In sensitive moments — restructuring, benefit cuts — I keep communication honest yet caring, protecting both trust and the employer brand.</p></article>
-        <article class="card"><span class="num">04</span><h4 data-vi="Cá nhân hóa để ai cũng thấy được ghi nhận">I make everyone feel seen</h4><p data-vi="Mình cá nhân hóa trải nghiệm nhân viên — từ điểm chạm nhỏ đến khoảnh khắc lớn — để mỗi người thấy được ghi nhận và thuộc về.">I personalize the employee experience — from small touchpoints to big moments — so people feel recognized and that they belong.</p></article>
-        <article class="card"><span class="num">05</span><h4 data-vi="Thực thi từ đầu đến cuối">I execute end-to-end</h4><p data-vi="Từ chiến lược đến ngân sách, hậu cần, đo lường — tự làm với chương trình nhỏ, dẫn dắt team/agency với sự kiện lớn.">From strategy to budget, logistics and measurement — solo for smaller programs, leading teams and agencies for large-scale events.</p></article>
-        <article class="card"><span class="num">06</span><h4 data-vi="Biến trải nghiệm thành câu chuyện">I turn experience into story</h4><p data-vi="Mình biến trải nghiệm nhân viên thật thành truyền thông nội bộ và câu chuyện thương hiệu tuyển dụng mà người ta cảm được.">I turn real employee experience into internal communication and employer-brand stories people actually feel.</p></article>
-      </div>
-      <p class="subhead" data-vi="Kỹ năng">Skills</p>
-      <div class="chips">
-        <span class="chip" style="font-weight:600"><b data-vi="Thiết kế Đào tạo">Training Design</b></span><span class="chip" style="font-weight:600"><b data-vi="Đứng lớp / Facilitation">Facilitation / Đứng lớp</b></span><span class="chip" style="font-weight:600"><b data-vi="Đào tạo Kỹ năng mềm &amp; Onboarding">Soft-skills &amp; Onboarding Training</b></span><span class="chip">Internal Communications</span><span class="chip">Content &amp; Storytelling</span><span class="chip">Employee Engagement</span><span class="chip">Culture Development</span><span class="chip">Event Management (solo + agency)</span><span class="chip">Employer Branding / EVP</span><span class="chip">Employee Listening &amp; Survey</span><span class="chip">Data &amp; Reporting</span><span class="chip">Stakeholder Management</span><span class="chip">Change Communication</span><span class="chip">Canva</span><span class="chip">AI Tools</span><span class="chip">Microsoft 365</span>
-      </div>
-    </div>
-
-    <!-- TAB AWARDS -->
-    <div class="tabpanel" role="tabpanel" id="p-awards" aria-labelledby="t-awards" hidden>
-      <div class="aw-grid" id="awStrip"></div>
-      <p class="aw-empty" id="awEmpty" data-vi="Sẽ cập nhật sớm.">Coming soon.</p>
-    </div>
-
-    <!-- TAB 2 -->
-    <div class="tabpanel" role="tabpanel" id="p-cases" aria-labelledby="t-cases" hidden>
-
-      <article class="sc">
-        <div>
-          <div class="tag"><b>01</b><span data-vi="Chiến lược văn hóa · Restaff">Culture Strategy · Restaff</span></div>
-          <h3 data-vi="Làm cho văn hóa trở nên hữu hình">Making Culture Tangible</h3>
-          <div class="row"><h5 data-vi="Bối cảnh">Situation</h5><p data-vi="Mô hình dedicated team khiến văn hóa của khách hàng (chủ yếu Na Uy) có thể lấn át văn hóa Restaff.">In a dedicated-team model, client culture (mostly Norwegian) can overshadow Restaff's own.</p></div>
-          <div class="row"><h5 data-vi="Mình đã làm gì">What I did</h5><p data-vi="Thiết kế và vận hành culture listening, phân tích khoảng cách nhận thức giữa nhân viên và quản lý, chuyển insight thành 4 culture pillars cho 2026.">Designed and ran culture listening, analyzed the employee–manager perception gap, and shaped it into four culture pillars for 2026.</p></div>
-          <div class="row link"><h5>Business link</h5><p data-vi="Làm văn hóa hiện diện rõ, nhằm giữ người và bảo vệ thương hiệu tuyển dụng trong mô hình phụ thuộc khách hàng.">Making culture visible — aimed at keeping people and protecting the employer brand in a client-dependent model.</p></div>
-          <div class="row lesson"><h5 data-vi="Bài học">Lesson</h5><p data-vi="Không thể giả định “văn hóa đã có sẵn” — phải đo nó trước.">You can't assume culture already exists — you measure it first.</p></div>
-        </div>
-        <div class="sc-media">
-          <div class="pillars" aria-label="4 culture pillars 2026">
-            <div><i>01</i><p>Care for Self</p></div>
-            <div><i>02</i><p>Engage With Team</p></div>
-            <div><i>03</i><p>Connect with Restaff</p></div>
-            <div><i>04</i><p>Go Together with Clients</p></div>
-          </div>
-          <div class="flywheel"><small>Culture flywheel</small><div class="chain"><span>Personal Growth</span><i>→</i><span>Performance</span><i>→</i><span>Engagement</span><i>→</i><span>Growth</span></div></div>
-          <p class="note-quiet" data-vi="Điểm khảo sát được ẩn danh — khoảng cách được mô tả bằng lời.">Survey scores are anonymized — the gap is described in words.</p>
-        </div>
-      </article>
-
-      <article class="sc">
-        <div>
-          <div class="tag"><b>02</b><span data-vi="Kích hoạt văn hóa · Restaff">Culture Activation · Restaff</span></div>
-          <h3 data-vi="18 năm “Làm cùng, không làm cho”">18 Years of Working With, Not For</h3>
-          <div class="row"><h5 data-vi="Bối cảnh">Situation</h5><p data-vi="Kỷ niệm 18 năm, khoảng 150 người — rất dễ trở thành một bữa tiệc cho vui.">18th anniversary, around 150 people — easy to become just a party.</p></div>
-          <div class="row"><h5 data-vi="Mình đã làm gì">What I did</h5><p data-vi="Gắn sự kiện với tư tưởng văn hóa “We work with, not work for”; phụ trách concept, câu chuyện, truyền thông và đo feedback.">Tied the event to the cultural idea "We work with, not work for"; owned concept, narrative, communication and feedback.</p></div>
-          <div class="row link"><h5>Business link</h5><p data-vi="Biến một cột mốc thành công cụ củng cố bản sắc và gắn kết, nhằm tăng cảm giác thuộc về và giữ người.">Turning a milestone into a tool for identity and engagement — aimed at belonging and retention.</p></div>
-          <div class="row lesson"><h5 data-vi="Bài học">Lesson</h5><p data-vi="Sự kiện tốt không chỉ vui — nó phải nói được một điều về tổ chức.">A good event isn't just fun — it says something about the organization.</p></div>
-          <div class="metric">
-            <div><b>4.39<small style="font-size:.5em;color:var(--muted)"> /5</small></b><span data-vi="hài lòng (18 phản hồi)">satisfaction (18 responses)</span></div>
-            <div><b>~150</b><span data-vi="người tham dự">attendees</span></div>
-          </div>
-        </div>
-        <div class="sc-media">
-          <figure><div class="shot ratio-43"><img src="images/restaff-birthday-cakes.jpg" alt="Birthday celebration details" loading="lazy"></div><figcaption data-vi="Những chi tiết nhỏ, mang tính cá nhân trong ngày sinh nhật.">Small, personal details on the day.</figcaption></figure>
-          <figure><div class="shot contain ratio-wide"><img src="images/restaff-birthday-feedback.jpg" alt="Birthday feedback form result 4.39 out of 5" loading="lazy"></div><figcaption data-vi="Kết quả form feedback sau sự kiện.">Post-event feedback form result.</figcaption></figure>
-        </div>
-      </article>
-
-      <article class="sc">
-        <div>
-          <div class="tag"><b>03</b><span data-vi="Truyền thông thay đổi · Restaff">Change Communication · Restaff</span></div>
-          <h3 data-vi="Nói điều khó một cách tử tế">Saying hard things, kindly</h3>
-          <div class="row"><h5 data-vi="Bối cảnh">Situation</h5><p data-vi="Lần đầu công ty cắt giảm 22 nhân sự, sau đó cắt phúc lợi (bỏ thưởng loyalty, rút gọn company trip).">The company's first-ever 22-person layoff, followed by benefit cuts (loyalty reward removed, company trip scaled down).</p></div>
-          <div class="row"><h5 data-vi="Mình đã làm gì">What I did</h5><p data-vi="Tư vấn HR Manager cách tiếp cận, đồng chấp bút thông điệp CEO — trung thực mà tử tế; truyền thông bối cảnh qua townhall và trang nội bộ.">Advised the HR Manager on the approach and co-wrote the CEO's message — honest yet caring; explained the context through townhall and the intranet.</p></div>
-          <div class="row link"><h5>Business link</h5><p data-vi="Truyền thông đúng cách trong giai đoạn khó giúp bảo vệ niềm tin và thương hiệu tuyển dụng. Những gì ghi nhận được: quá trình chuyển giao diễn ra êm, một số người rời đi bày tỏ mong muốn quay lại, và không ghi nhận trường hợp nghỉ việc nào gắn với đợt cắt phúc lợi.">Handling a hard period well protects trust and employer brand. What we observed: transitions went smoothly, some departing colleagues expressed interest in returning, and no resignations linked to the benefit changes were recorded.</p></div>
-          <div class="row lesson"><h5 data-vi="Bài học">Lesson</h5><p data-vi="Thật thà không phải nói tất cả trần trụi, mà là nói đúng cách, đúng bối cảnh.">Honesty isn't saying everything bluntly — it's saying it the right way, in the right context.</p></div>
-        </div>
-        <div class="sc-media">
-          <div class="panel" style="background:transparent">
-            <small data-vi="Nguyên tắc mình giữ">Principles I held</small>
-            <div class="chain" data-vi="<span>Nói rõ bối cảnh</span><span>Không né tránh</span><span>Tôn trọng người ở lại và người rời đi</span><span>Kênh đúng, thời điểm đúng</span>"><span>Explain the context</span><span>Don't dodge</span><span>Respect those who stay and those who leave</span><span>Right channel, right timing</span></div>
-          </div>
-          <p class="note-quiet" data-vi="Tài liệu nội bộ của case này được giữ kín.">Internal documents for this case are kept confidential.</p>
-        </div>
-      </article>
-    </div>
-
-    <!-- TAB 3 RESTAFF -->
-    <div class="tabpanel" role="tabpanel" id="p-restaff" aria-labelledby="t-restaff" hidden>
-      <div class="chapter">
-        <p class="meta" data-vi="Employee Engagement Specialist · 04/2024 — 09/2026">Employee Engagement Specialist · Apr 2024 — Sep 2026</p>
-        <h3 data-vi="Phát triển &amp; Văn hóa doanh nghiệp">Growth &amp; Corporate Culture</h3>
-        <p data-vi="Nơi mình chuyển từ “làm hoạt động” sang “hiểu vấn đề tổ chức phía sau hoạt động” — đi sâu vào văn hóa, lắng nghe và phát triển.">Where I moved from "running activities" to "understanding the organizational problems behind them" — going deep into culture, listening and development.</p>
-      </div>
-      <div class="grid">
-        <article class="card"><h4 data-vi="Cụ thể hóa “We Care”">Making "We Care" concrete</h4><p data-vi="Biến khẩu hiệu thành điểm chạm thật: quà sinh nhật in tên riêng (lần đầu có tại Restaff), Men's Day, The Kindred Day cho nhân viên gắn bó lâu năm, CSR.">Turned a slogan into real touchpoints: personalised birthday gifts (a first at Restaff), Men's Day, The Kindred Day for long-tenure staff, CSR.</p><p class="biz"><b>Business link</b><span data-vi="Tăng ghi nhận và cảm giác thuộc về, nhằm giữ người.">More recognition and belonging — aimed at retention.</span></p></article>
-        <article class="card"><h4 data-vi="Lắng nghe nhân viên">Employee listening</h4><p data-vi="Culture Gap Survey, khảo sát retreat hai nhánh cho cả người đi và không đi (77 phản hồi) và Monthly Pulse Check với cái tên đời thường “Nói đi Nguyên nghe nè…”.">Culture Gap Survey, a dual-track retreat survey covering both attendees and non-attendees (77 responses), and a Monthly Pulse Check with an everyday name: "Nói đi Nguyên nghe nè…" ("Go on, I'm listening…").</p><p class="biz"><b>Business link</b><span data-vi="Đưa dữ liệu con người vào quyết định của lãnh đạo, nhằm phát hiện sớm rủi ro và giữ người.">People data for leadership decisions — aimed at spotting risks early and keeping people.</span></p></article>
-        <article class="card"><h4 data-vi="Leadership Outing — bớt team-building, thêm kết nối">Leadership Outing — less team-building, more connection</h4><p data-vi="Chuyến đi cho CEO, Caretaker và nhân viên senior. Khảo sát nhu cầu, cho bình chọn format và quãng đường, điều phối nhà cung cấp, hậu cần và an toàn — thiết kế quanh Thiên nhiên · Kết nối lại · Nhìn lại.">A trip for the CEO, Caretakers and senior staff. Researched needs, let people vote on format and route distance, handled vendors, logistics and safety — designed around Nature · Reconnection · Reflection.</p><p class="biz"><b>Business link</b><span data-vi="Đọc đúng nhu cầu của nhóm lãnh đạo → một trải nghiệm có ý nghĩa, không bị lập trình quá mức.">Reading a senior group's real needs → a meaningful experience, not an over-programmed one.</span></p></article>
-        <article class="card"><h4 data-vi="Sở hữu kế hoạch năm/quý">Owning the annual &amp; quarterly plan</h4><p data-vi="Làm việc trực tiếp với CEO và các quản lý; vận hành truyền thông nội bộ đa kênh (Jupiter, Viva Engage, Teams, email) theo content plan hàng tháng và dữ liệu engagement.">Working directly with the CEO and managers; running multi-channel internal comms (Jupiter, Viva Engage, Teams, email) on a monthly content plan informed by engagement data.</p><p class="biz"><b>Business link</b><span data-vi="Gắn công việc con người với ưu tiên kinh doanh.">Aligning people work with business priorities.</span></p></article>
-      </div>
-
-      <p class="subhead" data-vi="Hình ảnh">In pictures</p>
-      <div class="strip">
-        <figure><div class="shot"><img src="images/restaff-yep.jpg" alt="Restaff Year End Party" loading="lazy"></div><figcaption data-vi="Year End Party — khoảng 150 người.">Year End Party — around 150 people.</figcaption></figure>
-        <figure><div class="shot"><img src="images/restaff-retreat-2025.jpg" alt="Restaff Retreat 2025" loading="lazy"></div><figcaption data-vi="Retreat 2025 — 69 người tham gia.">Retreat 2025 — 69 participants.</figcaption></figure>
-        <figure><div class="shot"><img src="images/restaff-mens-day.jpg" alt="Men's Day barbershop at Restaff" loading="lazy"></div><figcaption data-vi="Men's Day — barbershop ngay tại văn phòng.">Men's Day — a barbershop right in the office.</figcaption></figure>
-        <figure><div class="shot"><img src="images/restaff-csr-school.jpg" alt="Restaff CSR school inauguration" loading="lazy"></div><figcaption data-vi="CSR — lễ khánh thành trường ở vùng khó khăn. Khuôn mặt trẻ em đã được lược bỏ.">CSR — a school inauguration in a remote area. Children's faces removed.</figcaption></figure>
-        <figure><div class="shot"><img src="images/restaff-townhall.jpg" alt="Office watching townhall together" loading="lazy"></div><figcaption data-vi="Townhall — cùng nghe từ văn phòng.">Townhall — watched together from the office.</figcaption></figure>
-        <figure><div class="shot contain"><img src="images/restaff-pulse-check-form.jpg" alt="Nói đi Nguyên nghe nè pulse check form" loading="lazy"></div><figcaption data-vi="Form pulse check “Nói đi Nguyên nghe nè…” — một lời mời, không phải cuộc thẩm vấn.">The "Nói đi Nguyên nghe nè…" pulse form — an invitation, not an interrogation.</figcaption></figure>
-      </div>
-
-      <div class="quote-card">
-        <figure><div class="shot contain"><img src="images/restaff-colleague-note.jpg" alt="Thank-you note from a colleague" loading="lazy"></div><figcaption data-vi="Lời nhắn từ một đồng nghiệp trong ngày làm việc cuối cùng.">A note from a colleague on their last day.</figcaption></figure>
-        <div>
-          <p class="subhead" style="margin-top:0" data-vi="Chương trình &amp; con số (giữ cả số thấp)">Programs &amp; numbers (low ones included)</p>
-          <div class="programs">
-            <div class="prog"><b>Year End Party</b><span>4.38/5</span><p data-vi="~150 người tham gia.">~150 participants.</p></div>
-            <div class="prog"><b>Retreat 2025</b><span>3.69/5</span><p data-vi="69 người · 71% phản hồi · Kết nối 3.87 · Hậu cần 3.59 — hậu cần là điểm cần cải thiện.">69 people · 71% feedback rate · Connection 3.87 · Logistics 3.59 — logistics was the lesson.</p></div>
-            <div class="prog"><b>The Kindred Day</b><span>3.33/5</span><p data-vi="26 người — chương trình tri ân nhân viên lâu năm; điểm thấp là bài học thật.">26 participants — honoring long-tenure staff; the low score was a real lesson.</p></div>
-            <div class="prog"><b data-vi="Chiến dịch hỗ trợ bão lụt">Typhoon relief campaign</b><span data-vi="3 tỉnh">3 provinces</span><p data-vi="Nhân viên đóng góp, công ty đối ứng 1:1.">Employee donations matched 1:1 by the company.</p></div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- TAB 4 ZAFAGO -->
-    <div class="tabpanel" role="tabpanel" id="p-zafago" aria-labelledby="t-zafago" hidden>
-      <div class="chapter">
-        <p class="meta" data-vi="Internal Communications &amp; Culture Development · 04/2023 — 03/2024">Internal Communications &amp; Culture Development · Apr 2023 — Mar 2024</p>
-        <h3 data-vi="Thực thi &amp; Thích nghi">Execution &amp; Adaptation</h3>
-        <p data-vi="Câu chuyện về thực thi — biến ý tưởng thành thứ chạy được, nhanh và gọn.">A story about execution — turning ideas into things that run, fast and lean.</p>
-      </div>
-      <div class="grid">
-        <article class="card"><h4 data-vi="Teambuilding sau 4 ngày onboard">Team-building after 4 days on the job</h4><p data-vi="Đọc năng lượng nhóm và thiết kế chương trình khi còn chưa có nhiều bối cảnh.">Read the group's energy and designed the program with very little context.</p><p class="biz"><b>Business link</b><span data-vi="Gắn kết đội ngũ nhanh; chứng minh khả năng deliver dưới áp lực.">Fast team bonding; delivery under pressure.</span></p></article>
-        <article class="card"><h4 data-vi="OKRs toàn công ty">Company-wide OKRs</h4><p data-vi="Thiết kế framework từ đầu, đào tạo toàn bộ nhân sự và theo sát đến khi 100% hiểu và áp dụng OKRs cá nhân.">Built the framework from scratch, trained everyone, and followed through until 100% understood and applied personal OKRs.</p><p class="biz"><b>Business link</b><span data-vi="Gắn nỗ lực cá nhân với mục tiêu công ty → alignment và năng suất.">Linking individual effort to company goals → alignment and productivity.</span></p></article>
-        <article class="card"><h4 data-vi="Onboarding văn hóa">Cultural onboarding</h4><p data-vi="Hoàn thiện tài liệu và quy trình, trực tiếp đào tạo văn hóa để 100% nhân viên mới hiểu văn hóa từ ngày đầu.">Refined materials and process, and ran culture training so 100% of new joiners understood the culture from day one.</p><p class="biz"><b>Business link</b><span data-vi="Hội nhập nhanh, rút ngắn thời gian đến hiệu suất.">Faster integration, shorter time-to-productivity.</span></p></article>
-        <article class="card"><h4 data-vi="Trainer kỹ năng mềm">Soft-skills trainer</h4><p data-vi="Thiết kế và đứng lớp theo nhu cầu thật của từng bộ phận.">Designed and delivered sessions based on each team's real needs.</p><p class="biz"><b>Business link</b><span data-vi="Nâng năng lực đội ngũ theo nhu cầu thật.">Building capability around real needs.</span></p></article>
-      </div>
-      <p class="subhead" data-vi="Hình ảnh">In pictures</p>
-      <div class="strip">
-        <figure><div class="shot"><img src="images/zafago-teambuilding.jpg" alt="Zafago team building 2023" loading="lazy"></div><figcaption data-vi="Teambuilding 2023.">Team-building 2023.</figcaption></figure>
-        <figure><div class="shot"><img src="images/zafago-training-2.jpg" alt="Nguyen facilitating a training session" loading="lazy"></div><figcaption data-vi="Đứng lớp đào tạo nội bộ.">Facilitating an internal session.</figcaption></figure>
-        <figure><div class="shot"><img src="images/zafago-training-1.jpg" alt="Nguyen leading a session" loading="lazy"></div><figcaption data-vi="Buổi chia sẻ theo nhóm nhỏ.">A small-group session.</figcaption></figure>
-        <figure><div class="shot contain"><img src="images/softskill-facilitator-deck.jpg" alt="Keeping the Flow: 4T for Facilitators deck" loading="lazy"></div><figcaption data-vi="Giáo án “Keeping the Flow: 4T for Facilitators”.">Deck: "Keeping the Flow: 4T for Facilitators".</figcaption></figure>
-        <figure><div class="shot contain"><img src="images/softskill-anger-deck.jpg" alt="Giận thôi đừng dữ soft skills deck" loading="lazy"></div><figcaption data-vi="Giáo án kỹ năng mềm “Giận thôi đừng dữ”.">Soft-skills deck: "Giận thôi đừng dữ" (on managing anger).</figcaption></figure>
-        <figure><div class="shot"><img src="images/zafago-gift-story.jpg" alt="Zafago gift shared by a colleague" loading="lazy"></div><figcaption data-vi="Một món quà nhỏ được đồng nghiệp chia sẻ lên mạng xã hội.">A small gift, shared by a colleague on social media.</figcaption></figure>
-      </div>
-    </div>
-
-    <!-- TAB 5 GOSU -->
-    <div class="tabpanel" role="tabpanel" id="p-gosu" aria-labelledby="t-gosu" hidden>
-      <div class="chapter">
-        <p class="meta" data-vi="Community Development &amp; Customer Service · 2020 — 2023">Community Development &amp; Customer Service · 2020 — 2023</p>
-        <h3 data-vi="Hiểu ngành &amp; nền tảng lấy con người làm đầu">Learning an industry &amp; a people-first foundation</h3>
-        <p data-vi="Nơi mình học đọc “người” và hiểu một ngành — muốn phục vụ ai, phải hiểu thế giới của họ trước.">Where I learned to read people and understand an industry — to serve someone, you first understand their world.</p>
-      </div>
-      <div class="grid grid-3">
-        <article class="card"><h4 data-vi="Xây quy trình CS từ con số 0">Building customer service from zero</h4><p data-vi="Cho app và mảng game.">For the app and gaming products.</p><p class="biz"><b>Business link</b><span data-vi="Trải nghiệm khách hàng tốt, nhằm giữ chân người dùng.">Better CX — aimed at keeping users.</span></p></article>
-        <article class="card"><h4 data-vi="Cộng đồng game &amp; sự kiện">Game community &amp; events</h4><p data-vi="Livestream, sự kiện ingame và offline, booth.">Livestreams, in-game and offline events, booths.</p><p class="biz"><b>Business link</b><span data-vi="Gắn kết cộng đồng → giá trị vòng đời người dùng.">Community engagement → user lifetime value.</span></p></article>
-        <article class="card"><h4 data-vi="Đào tạo sản phẩm &amp; truyền thông nội bộ">Product training &amp; internal comms</h4><p data-vi="Cho nhân sự mới, PG và thực tập sinh.">For new hires, event staff and interns.</p><p class="biz"><b>Business link</b><span data-vi="Đội ngũ hiểu sản phẩm → chất lượng phục vụ đồng đều.">Product-fluent staff → consistent service quality.</span></p></article>
-      </div>
-      <p class="subhead" data-vi="Hình ảnh">In pictures</p>
-      <div class="strip">
-        <figure><div class="shot"><img src="images/gosu-booth.jpg" alt="Gosu game booth at an offline event" loading="lazy"></div><figcaption data-vi="Booth game tại sự kiện offline.">Game booth at an offline event.</figcaption></figure>
-        <figure><div class="shot"><img src="images/gosu-team.jpg" alt="Gosu team" loading="lazy"></div><figcaption data-vi="Cùng team.">With the team.</figcaption></figure>
-        <figure><div class="shot"><img src="images/gosu-outing.jpg" alt="Team outing on the water" loading="lazy"></div><figcaption data-vi="Một chuyến đi của team.">A team outing.</figcaption></figure>
-      </div>
-    </div>
+<div class="section-head"><span class="eyebrow reveal" data-vi="Những thứ mình làm">What I do</span><h2 class="reveal" data-vi="Từ trải nghiệm nhân viên đến phát triển tổ chức.">From employee experience to organizational development.</h2><p class="reveal" data-vi="Mình có kinh nghiệm trong các lĩnh vực People &amp; Culture, Internal Communications, Employee Engagement và Learning &amp; Development.">I have experience in People &amp; Culture, Internal Communications, Employee Engagement and Learning &amp; Development.</p><p class="reveal" data-vi="Những công việc mình từng tham gia có thể chia thành sáu nhóm:">The work I have been part of falls into six groups:</p></div><div class="six"><div class="reveal"><span class="ed-num">01</span><h3 data-vi="Culture Development – Phát triển văn hóa">Culture Development</h3><p data-vi="Tìm hiểu văn hóa hiện tại, lắng nghe nhân viên, nhận diện khoảng cách và chuyển hóa giá trị tổ chức thành những hành vi, trải nghiệm cụ thể.">Understand the current culture, listen to employees, spot the gaps and turn organizational values into concrete behaviours and experiences.</p></div><div class="reveal"><span class="ed-num">02</span><h3 data-vi="Employee Experience &amp; Engagement">Employee Experience &amp; Engagement</h3><p data-vi="Thiết kế hành trình trải nghiệm nhân viên, các chương trình gắn kết và những điểm chạm giúp nhân viên cảm thấy được quan tâm, ghi nhận và thuộc về.">Design the employee journey, engagement programmes and touchpoints that help people feel cared for, recognised and that they belong.</p></div><div class="reveal"><span class="ed-num">03</span><h3 data-vi="Learning &amp; Development">Learning &amp; Development</h3><p data-vi="Thiết kế nội dung đào tạo, tài liệu học tập, chương trình hội nhập và các hoạt động phát triển kỹ năng phù hợp với nhu cầu thực tế.">Design training content, learning materials, onboarding programmes and skill-building activities that match real needs.</p></div><div class="reveal"><span class="ed-num">04</span><h3 data-vi="Internal Communications">Internal Communications</h3><p data-vi="Kết nối thông tin giữa lãnh đạo và nhân viên, chuyển tải những thông điệp quan trọng theo cách rõ ràng, dễ hiểu và phù hợp với từng bối cảnh.">Connect leaders and employees, and carry important messages in a way that is clear, easy to understand and suited to the context.</p></div><div class="reveal"><span class="ed-num">05</span><h3 data-vi="Organizational Development">Organizational Development</h3><p data-vi="Quan tâm đến cách tổ chức vận hành, phối hợp, phát triển đội ngũ và thích nghi với thay đổi. Đây cũng là hướng mình muốn tiếp tục đào sâu.">Look at how an organization runs, collaborates, develops its teams and adapts to change. This is also the direction I want to go deeper into.</p></div><div class="reveal"><span class="ed-num">06</span><h3 data-vi="Event &amp; Program Management">Event &amp; Program Management</h3><p data-vi="Biến ý tưởng thành chương trình thực tế, từ concept, nội dung, ngân sách, vận hành đến đánh giá sau chương trình.">Turn ideas into real programmes: concept, content, budget, operations and post-programme evaluation.</p></div></div><h3 class="sub-title reveal" data-vi="Một số hành trình mình đã tham gia">Some of the journeys I have been part of</h3><div class="jr-list"><article class="jr reveal"><span class="ed-num">01</span><div><h3 data-vi="Làm cho văn hóa trở nên hữu hình">Making culture visible</h3><p class="jr-tag">Culture Strategy · Restaff</p><p data-vi="&lt;b&gt;Bài toán:&lt;/b&gt; Văn hóa của khách hàng trong mô hình Dedicated Team có thể ảnh hưởng đến cách nhân viên nhận diện và trải nghiệm văn hóa Restaff."><b>The challenge:</b> In the Dedicated Team model, client cultures can shape how employees recognise and experience Restaff culture.</p><p data-vi="&lt;b&gt;Mình đã làm:&lt;/b&gt; Thiết kế và vận hành Culture Listening, phân tích khoảng cách nhận thức giữa nhân viên và quản lý, chuyển insight thành bốn trụ cột văn hóa cho năm 2026."><b>What I did:</b> Designed and ran Culture Listening, analysed the perception gap between employees and managers, and turned the insight into four culture pillars for 2026.</p><p data-vi="&lt;b&gt;Giá trị:&lt;/b&gt; Tạo cơ sở để tổ chức nhìn nhận văn hóa từ dữ liệu thực tế thay vì giả định."><b>Value:</b> Gave the organization a basis for seeing its culture through real data rather than assumptions.</p></div></article><article class="jr reveal"><span class="ed-num">02</span><div><h3 data-vi="Biến một cột mốc thành trải nghiệm chung">Turning a milestone into a shared experience</h3><p class="jr-tag">Culture Activation · Restaff</p><p data-vi="&lt;b&gt;Bài toán:&lt;/b&gt; Kỷ niệm 18 năm công ty có thể dễ dàng trở thành một sự kiện chỉ để vui."><b>The challenge:</b> An 18th company anniversary could easily become an event that is only for fun.</p><p data-vi="&lt;b&gt;Mình đã làm:&lt;/b&gt; Phát triển concept dựa trên tinh thần &quot;We work with, not work for&quot;, phụ trách câu chuyện, truyền thông, trải nghiệm và đánh giá chương trình."><b>What I did:</b> Developed the concept around "We work with, not work for", and owned the story, communications, experience and evaluation.</p><p data-vi="&lt;b&gt;Kết quả:&lt;/b&gt; 4.39/5 điểm hài lòng, khoảng 150 người tham dự."><b>Result:</b> 4.39/5 satisfaction, around 150 attendees.</p><p data-vi="&lt;b&gt;Giá trị:&lt;/b&gt; Kết nối một cột mốc doanh nghiệp với bản sắc và cảm giác thuộc về."><b>Value:</b> Connected a company milestone with identity and a sense of belonging.</p><div class="strip reveal"><figure><div class="shot ratio-43"><img src="images/restaff-birthday-cakes.jpg" alt="Birthday celebration details" loading="lazy"></div><figcaption data-vi="Những chi tiết nhỏ, mang tính cá nhân trong ngày sinh nhật.">Small, personal details on the day.</figcaption></figure><figure><div class="shot contain ratio-wide"><img src="images/restaff-birthday-feedback.jpg" alt="Birthday feedback form result 4.39 out of 5" loading="lazy"></div><figcaption data-vi="Kết quả form feedback sau sự kiện.">Post-event feedback form result.</figcaption></figure></div></div></article><article class="jr reveal"><span class="ed-num">03</span><div><h3 data-vi="Nói điều khó một cách tử tế">Saying hard things with kindness</h3><p class="jr-tag">Change Communication · Restaff</p><p data-vi="&lt;b&gt;Bài toán:&lt;/b&gt; Công ty trải qua giai đoạn cắt giảm nhân sự và điều chỉnh phúc lợi."><b>The challenge:</b> The company went through layoffs and benefit changes.</p><p data-vi="&lt;b&gt;Mình đã làm:&lt;/b&gt; Tư vấn HR Manager về cách tiếp cận, đồng chấp bút thông điệp CEO và triển khai truyền thông qua Townhall cùng các kênh nội bộ."><b>What I did:</b> Advised the HR Manager on the approach, co-wrote the CEO message and rolled out communication through a Townhall and internal channels.</p><p data-vi="&lt;b&gt;Nguyên tắc:&lt;/b&gt; Nói rõ bối cảnh, không né tránh, tôn trọng cả người ở lại và người rời đi."><b>Principle:</b> Explain the context, do not dodge, respect both those who stay and those who leave.</p><p data-vi="&lt;b&gt;Giá trị:&lt;/b&gt; Góp phần duy trì niềm tin trong giai đoạn tổ chức có nhiều thay đổi."><b>Value:</b> Helped maintain trust through a period of heavy change.</p></div></article><article class="jr reveal"><span class="ed-num">04</span><div><h3 data-vi="Lắng nghe trước khi thiết kế">Listening before designing</h3><p class="jr-tag">Employee Listening · Restaff</p><p data-vi="&lt;b&gt;Bài toán:&lt;/b&gt; Làm thế nào để tổ chức hiểu được điều nhân viên thực sự cần thay vì chỉ dựa vào nhận định của người quản lý?"><b>The challenge:</b> How can the organization understand what employees really need, instead of relying only on managers’ views?</p><p data-vi="&lt;b&gt;Mình đã làm:&lt;/b&gt; Culture Gap Survey, Monthly Pulse Check và khảo sát Retreat với hai nhóm nhân viên tham gia và không tham gia."><b>What I did:</b> Culture Gap Survey, Monthly Pulse Check and a Retreat survey covering both attendees and non-attendees.</p><p data-vi="&lt;b&gt;Giá trị:&lt;/b&gt; Đưa tiếng nói và dữ liệu nhân viên vào quá trình ra quyết định."><b>Value:</b> Brought employee voice and data into decision-making.</p></div></article><article class="jr reveal"><span class="ed-num">05</span><div><h3 data-vi="Đưa việc học vào công việc">Bringing learning into the work</h3><p class="jr-tag">Learning &amp; Development · Restaff / Zafago</p><p data-vi="&lt;b&gt;Bài toán:&lt;/b&gt; Làm thế nào để các nội dung đào tạo thực sự hữu ích với công việc hàng ngày?"><b>The challenge:</b> How can training be genuinely useful in daily work?</p><p data-vi="&lt;b&gt;Mình đã làm:&lt;/b&gt; Thiết kế giáo án, đào tạo kỹ năng mềm, kỹ năng giao tiếp, lắng nghe chủ động, hội nhập văn hóa và triển khai framework OKRs."><b>What I did:</b> Designed lesson plans, delivered soft skills, communication, active listening and culture onboarding training, and rolled out the OKRs framework.</p><p data-vi="&lt;b&gt;Giá trị:&lt;/b&gt; Hỗ trợ nhân viên hiểu, thực hành và áp dụng kiến thức vào công việc."><b>Value:</b> Helped employees understand, practise and apply what they learned.</p></div></article><article class="jr reveal"><span class="ed-num">06</span><div><h3 data-vi="Từ ý tưởng đến triển khai">From idea to delivery</h3><p class="jr-tag" data-vi="Program &amp; Event Management · Nhiều tổ chức">Program &amp; Event Management · Several organizations</p><p data-vi="Thiết kế và vận hành các chương trình nội bộ, teambuilding, Townhall, Company Trip, Year End Party, hoạt động cộng đồng và các chiến dịch truyền thông.">Designed and ran internal programmes, teambuilding, Townhalls, company trips, Year End Parties, community activities and communication campaigns.</p><p data-vi="Mình phụ trách từ khâu tìm hiểu nhu cầu, lên ý tưởng, xây dựng kế hoạch, phối hợp nhà cung cấp đến vận hành và đánh giá.">I handle everything from understanding the need, ideation and planning to vendor coordination, operations and evaluation.</p></div></article></div>
   </div>
 </section>
 
-<!-- PROOF -->
-<section class="proof" aria-label="Key numbers">
+<section id="journey">
   <div class="wrap">
-    <div class="stats">
-      <div class="stat reveal"><b>4+</b><span data-vi="năm trong People &amp; Culture, Truyền thông nội bộ &amp; EX">years in People &amp; Culture, Internal Comms &amp; EX</span></div>
-      <div class="stat reveal"><b>4.39<small> /5</small></b><span data-vi="hài lòng với sinh nhật 18 năm công ty">satisfaction, 18th company birthday</span></div>
-      <div class="stat reveal"><b>~150</b><span data-vi="người tham dự sự kiện sinh nhật">attendees at the birthday event</span></div>
-      <div class="stat reveal"><b>3<small data-vi=" tỉnh"> provinces</small></b><span data-vi="chiến dịch hỗ trợ bão lụt (nhân viên đóng góp, công ty đối ứng 1:1)">typhoon relief campaign (staff donations, 1:1 company match)</span></div>
-      <div class="stat reveal"><b>4</b><span data-vi="trụ cột văn hóa 2026">culture pillars for 2026</span></div>
-    </div>
+<div class="section-head"><h2 class="reveal" data-vi="Hành trình nghề nghiệp">Career journey</h2></div><div class="job reveal"><p class="job-when" data-vi="Hiện tại">Present</p><div><h3>Talent Development Specialist – Culture &amp; L&amp;D</h3><p class="jr-tag">QDP – Quân Đạt &amp; Partners</p><p data-vi="Làm việc trong lĩnh vực phát triển con người, văn hóa và học tập nội bộ. Tham gia thiết kế chương trình hội nhập, truyền thông nội bộ và các hoạt động văn hóa doanh nghiệp.">Working in people development, culture and internal learning. Helping design onboarding programmes, internal communications and company culture activities.</p></div></div><div class="job reveal"><p class="job-when" data-vi="04/2024 – 09/2026">04/2024 – 09/2026</p><div><h3>Employee Engagement Specialist</h3><p class="jr-tag">Restaff – House of Norway</p><p data-vi="Phát triển và vận hành các chương trình Employee Engagement, Employee Experience và Culture Development.">Developed and ran Employee Engagement, Employee Experience and Culture Development programmes.</p><p data-vi="Làm việc với CEO, HR Manager và các quản lý trong việc xây dựng kế hoạch năm, lắng nghe nhân viên, truyền thông nội bộ và triển khai các chương trình văn hóa.">Worked with the CEO, HR Manager and managers on annual planning, employee listening, internal communications and culture programmes.</p><div class="strip reveal"><figure><div class="shot"><img src="images/restaff-yep.jpg" alt="Restaff Year End Party" loading="lazy"></div><figcaption data-vi="Year End Party — khoảng 150 người.">Year End Party — around 150 people.</figcaption></figure><figure><div class="shot"><img src="images/restaff-retreat-2025.jpg" alt="Restaff Retreat 2025" loading="lazy"></div><figcaption data-vi="Retreat 2025 — 69 người tham gia.">Retreat 2025 — 69 participants.</figcaption></figure><figure><div class="shot"><img src="images/restaff-mens-day.jpg" alt="Men's Day barbershop at Restaff" loading="lazy"></div><figcaption data-vi="Men's Day — barbershop ngay tại văn phòng.">Men's Day — a barbershop right in the office.</figcaption></figure><figure><div class="shot"><img src="images/restaff-csr-school.jpg" alt="Restaff CSR school inauguration" loading="lazy"></div><figcaption data-vi="CSR — lễ khánh thành trường ở vùng khó khăn. Khuôn mặt trẻ em đã được lược bỏ.">CSR — a school inauguration in a remote area. Children's faces removed.</figcaption></figure><figure><div class="shot"><img src="images/restaff-townhall.jpg" alt="Office watching townhall together" loading="lazy"></div><figcaption data-vi="Townhall — cùng nghe từ văn phòng.">Townhall — watched together from the office.</figcaption></figure><figure><div class="shot contain"><img src="images/restaff-pulse-check-form.jpg" alt="Nói đi Nguyên nghe nè pulse check form" loading="lazy"></div><figcaption data-vi="Form pulse check “Nói đi Nguyên nghe nè…” — một lời mời, không phải cuộc thẩm vấn.">The "Nói đi Nguyên nghe nè…" pulse form — an invitation, not an interrogation.</figcaption></figure><figure><div class="shot contain"><img src="images/restaff-colleague-note.jpg" alt="Thank-you note from a colleague" loading="lazy"></div><figcaption data-vi="Lời nhắn từ một đồng nghiệp trong ngày làm việc cuối cùng.">A note from a colleague on their last day.</figcaption></figure></div></div></div><div class="job reveal"><p class="job-when" data-vi="04/2023 – 03/2024">04/2023 – 03/2024</p><div><h3>Internal Communications &amp; Culture Development</h3><p class="jr-tag">Zafago Agency</p><p data-vi="Phụ trách truyền thông nội bộ, phát triển văn hóa, đào tạo hội nhập và triển khai các chương trình phát triển đội ngũ.">Owned internal communications, culture development, onboarding training and team development programmes.</p><div class="strip reveal"><figure><div class="shot"><img src="images/zafago-teambuilding.jpg" alt="Zafago team building 2023" loading="lazy"></div><figcaption data-vi="Teambuilding 2023.">Team-building 2023.</figcaption></figure><figure><div class="shot"><img src="images/zafago-training-2.jpg" alt="Nguyen facilitating a training session" loading="lazy"></div><figcaption data-vi="Đứng lớp đào tạo nội bộ.">Facilitating an internal session.</figcaption></figure><figure><div class="shot"><img src="images/zafago-training-1.jpg" alt="Nguyen leading a session" loading="lazy"></div><figcaption data-vi="Buổi chia sẻ theo nhóm nhỏ.">A small-group session.</figcaption></figure><figure><div class="shot contain"><img src="images/softskill-facilitator-deck.jpg" alt="Keeping the Flow: 4T for Facilitators deck" loading="lazy"></div><figcaption data-vi="Giáo án “Keeping the Flow: 4T for Facilitators”.">Deck: "Keeping the Flow: 4T for Facilitators".</figcaption></figure><figure><div class="shot contain"><img src="images/softskill-anger-deck.jpg" alt="Giận thôi đừng dữ soft skills deck" loading="lazy"></div><figcaption data-vi="Giáo án kỹ năng mềm “Giận thôi đừng dữ”.">Soft-skills deck: "Giận thôi đừng dữ" (on managing anger).</figcaption></figure><figure><div class="shot"><img src="images/zafago-gift-story.jpg" alt="Zafago gift shared by a colleague" loading="lazy"></div><figcaption data-vi="Một món quà nhỏ được đồng nghiệp chia sẻ lên mạng xã hội.">A small gift, shared by a colleague on social media.</figcaption></figure></div></div></div><div class="job reveal"><p class="job-when" data-vi="2020 – 2023">2020 – 2023</p><div><h3>Community Development &amp; Customer Service</h3><p class="jr-tag">GOSU Online Corporation</p><p data-vi="Xây dựng quy trình chăm sóc khách hàng, phát triển cộng đồng game, tổ chức sự kiện và đào tạo sản phẩm cho đội ngũ.">Built the customer care process, grew game communities, organised events and ran product training for the team.</p><div class="strip reveal"><figure><div class="shot"><img src="images/gosu-booth.jpg" alt="Gosu game booth at an offline event" loading="lazy"></div><figcaption data-vi="Booth game tại sự kiện offline.">Game booth at an offline event.</figcaption></figure><figure><div class="shot"><img src="images/gosu-team.jpg" alt="Gosu team" loading="lazy"></div><figcaption data-vi="Cùng team.">With the team.</figcaption></figure><figure><div class="shot"><img src="images/gosu-outing.jpg" alt="Team outing on the water" loading="lazy"></div><figcaption data-vi="Một chuyến đi của team.">A team outing.</figcaption></figure></div></div></div>
   </div>
 </section>
 
-<!-- ABOUT -->
+<section id="awards">
+  <div class="wrap">
+<div class="section-head"><h2 class="reveal" data-vi="Giải thưởng">Awards</h2></div><div class="aw-grid" id="awStrip"></div><p class="aw-empty" id="awEmpty" data-vi="Sẽ cập nhật sớm.">Coming soon.</p>
+  </div>
+</section>
+
 <section id="about" class="alt">
   <div class="wrap">
-    <div class="about-grid">
-      <div class="reveal">
-        <span class="eyebrow" data-vi="Về mình">About</span>
-        <div class="portrait"><img src="images/portrait.jpg" alt="Portrait of Nguyen Vo Thanh" loading="lazy"></div>
-      </div>
-      <div class="about-text">
-        <p class="lead reveal" data-vi="Mình không phải người làm event muốn chuyển sang People &amp; Culture — mà là người làm People &amp; Culture đi lên từ truyền thông nội bộ và gắn kết nhân viên.">I'm not an event organizer trying to move into People &amp; Culture — I'm a People &amp; Culture professional who grew up through internal communication and engagement.</p>
-        <div class="evo reveal"><span>Internal Communication</span><i>→</i><span>Employee Engagement</span><i>→</i><span>Employee Experience</span><i>→</i><span>Culture</span><i>→</i><span>People &amp; Culture</span></div>
-        <p class="reveal" data-vi="Hơn 4 năm qua, mình làm việc với phần hành trình nhân viên nhìn ngoài thì đơn giản nhưng thật ra không: nhân viên hiểu tổ chức ra sao, kết nối với nhau thế nào, lãnh đạo giao tiếp thế nào, và văn hóa trở thành điều người ta thật sự trải nghiệm bằng cách nào. Hướng dài hạn của mình là Organizational Development.">Over 4+ years I've worked on the part of the employee journey that looks simple from outside but isn't: how people understand the organization, connect with each other, how leaders communicate, and how culture becomes something people actually experience. Long term, I'm heading toward Organizational Development.</p>
-
-        <div class="traits reveal">
-          <div><b data-vi="Lắng nghe trước">Listening-first</b><p data-vi="Vào tổ chức mới là đi nghe trước, đề xuất sau.">In a new place, I listen before I propose.</p></div>
-          <div><b data-vi="Đặt đúng vấn đề">Problem-framer</b><p data-vi="“Tham gia thấp” chưa chắc do truyền thông — có thể là thời điểm, niềm tin, khối lượng việc.">Low participation isn't always a comms issue — it may be timing, trust or workload.</p></div>
-          <div><b data-vi="EQ cao &amp; tử tế">High EQ, kind</b><p data-vi="Giữ được niềm tin trong những tình huống nhạy cảm.">Keeps trust intact in sensitive situations.</p></div>
-          <div><b data-vi="Thực tế, không phô trương">Practical, not showy</b><p data-vi="Ngắn gọn, điềm tĩnh, tươi mới — không sến, không “làm màu”.">Concise, calm, fresh — no fluff.</p></div>
-          <div><b data-vi="Chủ động">Ownership</b><p data-vi="Tự đề xuất nhiều chương trình chưa từng có.">Proposes programs that didn't exist before.</p></div>
-          <div><b data-vi="Kể chuyện &amp; quan sát">Storyteller &amp; observer</b><p data-vi="Đọc năng lượng nhóm, không theo template.">Reads the room instead of following templates.</p></div>
-        </div>
-
-        <div class="cta-row reveal" style="margin-top:8px;display:flex;gap:12px;flex-wrap:wrap">
-          <a href="assets/Vo-Thanh-Nguyen-CV-EN.pdf" class="btn btn-primary" download data-vi="Tải CV (Tiếng Anh) <span aria-hidden='true'>↓</span>" onclick="typeof gtag==='function'&&gtag('event','download_cv_en',{file_name:'Vo-Thanh-Nguyen-CV-EN.pdf'})">Download CV (EN) <span aria-hidden="true">↓</span></a>
-          <a href="assets/Vo-Thanh-Nguyen-CV-VI.pdf" class="btn btn-primary" download data-vi="Tải CV (Tiếng Việt) <span aria-hidden='true'>↓</span>" onclick="typeof gtag==='function'&&gtag('event','download_cv_vi',{file_name:'Vo-Thanh-Nguyen-CV-VI.pdf'})">Download CV (VI) <span aria-hidden="true">↓</span></a>
-        </div>
-
-        <div class="timeline reveal">
-          <div class="tl"><span class="when" data-vi="04/2024 — 09/2026">Apr 2024 — Sep 2026</span><div><div class="role">Employee Engagement Specialist</div><div class="org" data-vi="Restaff – House of Norway · IT staffing Na Uy">Restaff – House of Norway · Norwegian IT staffing</div></div></div>
-          <div class="tl"><span class="when" data-vi="04/2023 — 03/2024">Apr 2023 — Mar 2024</span><div><div class="role">Internal Communications &amp; Culture Development</div><div class="org" data-vi="Zafago Agency · Agency marketing">Zafago Agency · Marketing agency</div></div></div>
-          <div class="tl"><span class="when">2020 — 2023</span><div><div class="role">Community Development &amp; Customer Service</div><div class="org" data-vi="Gosu Online Corporation · Game / Công nghệ">Gosu Online Corporation · Gaming / Tech</div></div></div>
-        </div>
-
-        <div class="meta-grid reveal">
-          <div><h4 data-vi="Học vấn &amp; Chứng chỉ">Education &amp; Certificates</h4><ul data-vi="<li>Cử nhân Quan hệ Quốc tế — Trường ĐH Sư phạm TP.HCM</li><li>Chứng chỉ Quản trị Nhân sự Hiện đại</li><li>Chứng chỉ Phương pháp Đào tạo Kỹ năng mềm</li><li>Phát triển Tổ chức — Udemy</li><li>LnD Roots: Khung Đào tạo — Gitiho</li>"><li>B.A. International Relations &amp; Affairs — HCMC University of Education</li><li>Certificate in Modern Human Resource Management</li><li>Certificate in Soft Skills Training Methodology</li><li>Organizational Development — Udemy</li><li>LnD Roots: Training Framework — Gitiho</li></ul></div>
-          <div><h4 data-vi="Ngôn ngữ">Languages</h4><ul data-vi="<li>Tiếng Việt — Bản ngữ</li><li>Tiếng Anh — Nâng cao</li>"><li>Vietnamese — Native</li><li>English — Advanced</li></ul></div>
-        </div>
-      </div>
-    </div>
+<div class="section-head"><span class="eyebrow reveal" data-vi="Về mình">About</span><h2 class="reveal" data-vi="Một chút về Nguyên.">A little about Nguyên.</h2></div><div class="prose"><p class="reveal" data-vi="Mình không bắt đầu sự nghiệp với một kế hoạch trở thành người làm People &amp; Culture.">I did not start my career planning to work in People &amp; Culture.</p><p class="reveal" data-vi="Mình bắt đầu từ Community Development và Customer Service, nơi mình học cách hiểu người dùng, xây dựng cộng đồng và nhìn nhận trải nghiệm từ phía người sử dụng.">I started in Community Development and Customer Service, where I learned to understand users, build communities and see experience from their side.</p><p class="reveal" data-vi="Sau đó, mình đi sâu hơn vào Internal Communications, Employee Engagement, văn hóa doanh nghiệp và Learning &amp; Development.">I then went deeper into Internal Communications, Employee Engagement, company culture and Learning &amp; Development.</p><p class="reveal" data-vi="Càng làm, mình càng nhận ra có nhiều vấn đề trong tổ chức không nằm ở việc thiếu hoạt động, mà nằm ở cách chúng ta hiểu con người, thiết kế công việc và tạo điều kiện để mọi người phát triển.">The longer I work, the more I see that many problems in organizations are not about a lack of activities, but about how we understand people, design work and make room for them to grow.</p><p class="reveal" data-vi="Mình thích những công việc có sự kết hợp giữa quan sát, phân tích, sáng tạo và thực thi. Có thể là một chương trình đào tạo, một cuộc khảo sát nhân viên, một chiến dịch truyền thông hay một hoạt động văn hóa.">I enjoy work that combines observation, analysis, creativity and execution. It might be a training programme, an employee survey, a communication campaign or a culture activity.</p><p class="reveal" data-vi="Điều mình quan tâm không chỉ là chương trình diễn ra như thế nào, mà còn là sau đó mọi người có hiểu thêm điều gì, làm được điều gì khác và tổ chức có thay đổi tích cực nào không.">What I care about is not only how a programme goes, but whether people understand something more afterwards, can do something differently, and whether the organization changes for the better.</p><p class="reveal" data-vi="Hướng phát triển của mình là Learning &amp; Development và Organizational Development, đặc biệt ở giao điểm giữa phát triển con người, văn hóa và hiệu quả tổ chức.">I am heading towards Learning &amp; Development and Organizational Development, especially where people development, culture and organizational performance meet.</p></div><h3 class="sub-title reveal" data-vi="Những điều mình coi trọng trong công việc">What I value at work</h3><div class="trio"><div class="reveal"><h3>Curiosity</h3><p data-vi="Luôn đặt câu hỏi và tìm hiểu trước khi kết luận.">Always ask and look into things before concluding.</p></div><div class="reveal"><h3>Empathy</h3><p data-vi="Hiểu góc nhìn của người khác trước khi đưa ra giải pháp.">Understand others’ point of view before offering a solution.</p></div><div class="reveal"><h3>Ownership</h3><p data-vi="Chủ động chịu trách nhiệm từ ý tưởng đến thực thi.">Take responsibility from idea to execution.</p></div><div class="reveal"><h3>Learning Agility</h3><p data-vi="Sẵn sàng học hỏi, thử nghiệm và điều chỉnh.">Ready to learn, experiment and adjust.</p></div><div class="reveal"><h3>Practicality</h3><p data-vi="Ưu tiên những giải pháp có thể áp dụng trong thực tế.">Prefer solutions that can actually be applied.</p></div></div><div class="cta-row reveal"><a href="assets/Vo-Thanh-Nguyen-CV-EN.pdf" class="btn btn-primary" download data-vi="Tải CV (Tiếng Anh) <span aria-hidden='true'>↓</span>" onclick="typeof gtag==='function'&&gtag('event','download_cv_en',{file_name:'Vo-Thanh-Nguyen-CV-EN.pdf'})">Download CV (EN) <span aria-hidden="true">↓</span></a><a href="assets/Vo-Thanh-Nguyen-CV-VI.pdf" class="btn btn-primary" download data-vi="Tải CV (Tiếng Việt) <span aria-hidden='true'>↓</span>" onclick="typeof gtag==='function'&&gtag('event','download_cv_vi',{file_name:'Vo-Thanh-Nguyen-CV-VI.pdf'})">Download CV (VI) <span aria-hidden="true">↓</span></a></div>
   </div>
 </section>
 
-<!-- TOOLS & TRAINING -->
 <section id="library">
   <div class="wrap">
-    <span class="eyebrow reveal" data-vi="Sản phẩm &amp; Giáo án">Tools &amp; Training</span>
-    <h2 class="reveal" data-vi="Thứ mình tự xây, và thứ mình đứng lớp.">Things I've built, and things I've taught.</h2>
+    <div class="section-head"><span class="eyebrow reveal" data-vi="Sản phẩm &amp; Giáo án">Tools &amp; Training</span><h2 class="reveal" data-vi="Những thứ mình tự xây dựng và những điều mình chia sẻ.">Things I have built and things I share.</h2><p class="reveal" data-vi="Không phải mọi hoạt động phát triển đều cần một lớp học. Đôi khi một công cụ nhỏ, một câu hỏi đúng hoặc một tài liệu dễ hiểu cũng có thể giúp ai đó nhìn lại cách mình đang làm việc.">Not every development activity needs a classroom. Sometimes a small tool, the right question or an easy document can help someone look again at how they work.</p></div>
 
     <!-- FEATURED -->
     <div class="card reveal feat">
       <img class="feat-hero" src="assets/hanh-phuc-hero.jpg" alt="" loading="lazy">
       <div class="feat-body">
         <span class="feat-eyebrow" data-vi="Khung 9 lĩnh vực · GNH">9-domain framework · GNH</span>
-        <h3 data-vi="Mức độ hạnh phúc <em>tự thân</em>">Self-assessed <em>happiness</em></h3>
-        <p data-vi="Web mình tự xây: cho bản thân 3 phút, nhìn lại 9 mặt của cuộc sống và xem dạo này mình đang thế nào. Có chẩn đoán và gợi ý cải thiện, miễn phí.">A web app I built: give yourself 3 minutes, look back at 9 areas of your life and see how you're doing. With a diagnosis and suggestions to improve. Free.</p>
+        <h3 data-vi="Mức độ hạnh phúc &lt;em&gt;tự thân&lt;/em&gt;">Self-assessed <em>happiness</em></h3>
+        <p data-vi="Một công cụ tự đánh giá dựa trên chín lĩnh vực của Gross National Happiness (GNH), giúp người dùng dành thời gian nhìn lại những khía cạnh khác nhau trong cuộc sống.">A self-assessment tool based on the nine domains of Gross National Happiness (GNH), helping you take time to look back at different sides of your life.</p>
         <a href="tarot/hanh-phuc-tu-than/" target="_blank" rel="noopener" class="btn btn-primary" onclick="typeof gtag==='function'&&gtag('event','click_try_hanh_phuc',{link_url:'https://nguyenthanhvo16.github.io/tarot/hanh-phuc-tu-than/'})"><span data-vi="Bắt đầu tự đánh giá">Start the self-assessment</span> <span aria-hidden="true">→</span></a>
       </div>
     </div>
@@ -752,8 +580,8 @@ footer{margin-top:96px;padding-top:24px;border-top:1px solid var(--line);display
     <div class="card reveal feat feat2">
       <div class="feat-body">
         <span class="feat-eyebrow" data-vi="9 mảng công việc · 3 phút">9 areas of work · 3 minutes</span>
-        <h3 data-vi="Dạo này đi làm <em>có ổn không?</em>">How's work going <em>lately?</em></h3>
-        <p data-vi="Web mình tự xây: chín câu ngắn nhìn lại 2 tuần vừa qua, từ khối lượng việc, quyền tự quyết tới sức còn lại sau giờ làm. Chỉ ra 2 mảng cần chú ý và vài việc nhỏ làm ngay. Không cần đăng nhập, không phải chẩn đoán.">A web app I built: nine short questions to look back at the past two weeks, from workload and autonomy to the energy left after hours. It highlights the 2 areas needing attention and a few small actions to take now. No login, not a diagnosis.</p>
+        <h3 data-vi="Dạo này đi làm &lt;em&gt;có ổn không?&lt;/em&gt;">How’s work going <em>lately?</em></h3>
+        <p data-vi="Một công cụ gồm chín câu hỏi giúp người đi làm nhìn lại trải nghiệm công việc trong hai tuần gần nhất, nhận diện những khía cạnh cần chú ý và tìm ra một vài thay đổi nhỏ có thể thực hiện.">A nine-question tool for looking back at the last two weeks of work, spotting what needs attention and finding a few small changes you can make.</p>
         <a href="tarot/gan-ket-cong-viec/" target="_blank" rel="noopener" class="btn btn-primary" onclick="typeof gtag==='function'&&gtag('event','click_try_gan_ket_cong_viec',{link_url:'https://nguyenthanhvo16.github.io/tarot/gan-ket-cong-viec/'})"><span data-vi="Nhìn lại công việc">Check in on my work</span> <span aria-hidden="true">→</span></a>
       </div>
     </div>
@@ -765,19 +593,24 @@ footer{margin-top:96px;padding-top:24px;border-top:1px solid var(--line);display
   </div>
 </section>
 
+<section id="education" class="alt">
+  <div class="wrap">
+<div class="section-head"><h2 class="reveal" data-vi="Học vấn &amp; Phát triển chuyên môn">Education &amp; professional development</h2></div><ul class="plain"><li class="reveal" data-vi="Cử nhân Quan hệ Quốc tế – Trường Đại học Sư phạm TP.HCM.">BA in International Relations – Ho Chi Minh City University of Education.</li><li class="reveal" data-vi="Chứng chỉ Quản trị Nhân sự Hiện đại.">Certificate in Modern Human Resource Management.</li><li class="reveal" data-vi="Chứng chỉ Phương pháp Đào tạo Kỹ năng mềm.">Certificate in Soft Skills Training Methods.</li><li class="reveal" data-vi="Organizational Development – Udemy.">Organizational Development – Udemy.</li><li class="reveal" data-vi="LnD Roots: Khung Đào tạo – Gitiho.">LnD Roots: Training Framework – Gitiho.</li></ul><h3 class="sub-title reveal" data-vi="Ngôn ngữ">Languages</h3><ul class="plain"><li class="reveal" data-vi="Tiếng Việt – Bản ngữ.">Vietnamese – Native.</li><li class="reveal" data-vi="Tiếng Anh – Nâng cao.">English – Advanced.</li></ul>
+  </div>
+</section>
+
 <!-- CONTACT -->
 <section id="contact" class="contact">
   <div class="wrap">
     <span class="eyebrow reveal" data-vi="Liên hệ">Contact</span>
-    <h2 class="reveal" data-vi="Cùng trò chuyện về khoảng giữa <em>con người và tổ chức.</em>">Let's talk about the space between <em>people and the organization.</em></h2>
+    <h2 class="reveal" data-vi="Cùng trò chuyện về con người và sự phát triển của tổ chức.">Let’s talk about people and how organizations grow.</h2><p class="contact-lead reveal" data-vi="Mình luôn sẵn lòng trao đổi về People &amp; Culture, Learning &amp; Development, Employee Experience và những câu chuyện phía sau cách chúng ta làm việc cùng nhau.">I am always glad to talk about People &amp; Culture, Learning &amp; Development, Employee Experience and the stories behind how we work together.</p>
     <div class="contact-links reveal">
       <a href="mailto:nguyenthanhvo16@gmail.com"><small>Email</small><span>nguyenthanhvo16@gmail.com</span></a>
-      <a href="https://www.linkedin.com/in/nguyenvoganket" target="_blank" rel="noopener"><small>LinkedIn</small><span>in/nguyenvoganket ↗</span></a>
+      <a href="https://www.linkedin.com/in/nguyenvoganket" target="_blank" rel="noopener"><small>LinkedIn</small><span>linkedin.com/in/nguyenvoganket ↗</span></a>
       <div><small data-vi="Địa điểm">Location</small><span data-vi="TP. Hồ Chí Minh, Việt Nam">Ho Chi Minh City, Vietnam</span></div>
     </div>
     <footer>
-      <span>© <span id="yr">2026</span> Nguyen Vo Thanh</span>
-      <span>Employee Experience · Internal Communication · People &amp; Culture</span>
+      <span>© <span id="yr">2026</span> Nguyen Vo | People &amp; Culture · Learning &amp; Development · Organizational Development</span>
     </footer>
   </div>
 </section>
@@ -815,7 +648,7 @@ footer{margin-top:96px;padding-top:24px;border-top:1px solid var(--line);display
   window.addEventListener('resize',function(){if(window.innerWidth>=960)setMenu(false)});
 
   /* Language */
-  var titles={en:document.title,vi:'Võ Thành Nguyên — Employee Experience · People & Culture'};
+  var titles={en:document.title,vi:'Võ Thành Nguyên — People & Culture · Learning & Development'};
   var nodes=document.querySelectorAll('[data-vi]');
   nodes.forEach(function(el){el.setAttribute('data-en',el.innerHTML)});
   var langBtns=document.querySelectorAll('.lang button');
@@ -975,10 +808,6 @@ footer{margin-top:96px;padding-top:24px;border-top:1px solid var(--line);display
       });
     });
   })();
-
-  function openAwards(){var ta=document.getElementById('t-awards');if(!ta)return;ta.click();var w=document.getElementById('work');if(w)window.scrollTo({top:w.getBoundingClientRect().top+window.scrollY-40,behavior:'smooth'})}
-  if(location.hash==='#awards')setTimeout(openAwards,150);
-  document.querySelectorAll('a[href="#awards"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();history.replaceState(null,'','#awards');openAwards()})});
 
   /* Visual: icons + expandable */
   (function(){
