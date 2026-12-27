@@ -1,6 +1,6 @@
 /* Chuyện người Nguyên kể — giao diện trẻ: màu rực, viền đậm, nhãn dán, bóng cứng */
 :root{
-  --bg:#fff6f1; --surface:#ffffff; --ink:#1f1b2e; --ink-soft:#4d4663; --muted:#8a839c;
+  --bg:#fff6f1; --surface:#ffffff; --ink:#1f1b2e; --ink-soft:#4d4663; --muted:#655e78;
   --line:#1f1b2e; --soft-line:rgba(31,27,46,.14);
   --coral:#ff6b5e; --lav:#b9a2ff; --mint:#5fe0b4; --sun:#ffd43b; --sky:#74c7ff; --pink:#ff9ecb;
   --accent:#ff6b5e; --accent-soft:#ffe3df; --gold:#c27a00; --gold-soft:#fff0b8;
@@ -184,3 +184,5 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
   .post-list .post h3{font-size:16px;line-height:1.35;margin:2px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
   .post-list .post p{display:none}
 }
+
+.crumbs a,.footer a{display:inline-block;padding:8px 0}
